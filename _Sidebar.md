@@ -39,9 +39,11 @@
 * [Discover SQL Server Instances](https://www.youtube.com/watch?v=HFYdGgOb32o)
 * [Audit Configurations](https://www.youtube.com/watch?v=b1gb3v1WWmo)
 * [SQL Login to Sysadmin-Auto](https://www.youtube.com/watch?v=gPbxLqSdiuk)
+* [SQL Login to Sysadmin-LoginEnum+PwGuess](https://vimeo.com/216061453)
 * [SQL Login to Sysadmin-Link Crawling 1](https://www.youtube.com/watch?v=7_5E0enLQ9U)
 * [SQL Login to Sysadmin-Link Crawling 2](https://vimeo.com/216061423)
 * [SQL Login to OS Admin-UNC Path Injection](https://www.youtube.com/watch?v=a07OcFkeu8w)
+
 * [OS Admin to Sysadmin-Impersonation](https://vimeo.com/216061463)
 * [Find Sensitive Data](https://www.youtube.com/watch?v=EfQHaYu_OyU)
 
