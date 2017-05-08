@@ -37,11 +37,12 @@
 ## PowerUpSQL Videos
 
 * [Discover SQL Server Instances](https://www.youtube.com/watch?v=HFYdGgOb32o)
-* [OS Admin to Sysadmin Priv Esc](https://vimeo.com/216061463)
+
 * [Audit Configurations](https://www.youtube.com/watch?v=b1gb3v1WWmo)
 * [Exploit Weak Configurations](https://www.youtube.com/watch?v=gPbxLqSdiuk)
 * [Find Sensitive Data](https://www.youtube.com/watch?v=EfQHaYu_OyU)
-* [UNC Path Injection](https://www.youtube.com/watch?v=a07OcFkeu8w)
+* [PrivEsc - Login to OS Admin - UNC Path Injection](https://www.youtube.com/watch?v=a07OcFkeu8w)
+* [PrivEsc - OS Admin to Sysadmin - Impersonation](https://vimeo.com/216061463)
 * [Database Link Crawling 1](https://www.youtube.com/watch?v=7_5E0enLQ9U)
 * [Database Link Crawling 2](https://vimeo.com/216061423)
 
