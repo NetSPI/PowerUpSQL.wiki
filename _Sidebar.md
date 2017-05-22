@@ -18,6 +18,7 @@
 * [Third Party](https://github.com/NetSPI/PowerUpSQL/wiki/Third-Party-Functions)
 
 ## PowerUpSQL Talks
+* 2017 May [Secure360 Slides](https://www.slideshare.net/nullbind/2017-secure360-hacking-sql-server-on-scale-with-powershell)
 * 2017 May [THOTCON Slides](https://www.slideshare.net/nullbind/2017-thotcon-hacking-sql-servers-on-scale-with-powershell)
 * 2016 OCT [Arcticcon Slides](http://www.slideshare.net/nullbind/2016-arcticcon-hacking-sql-server-on-scale-with-powershell-v2)
 * 2016 OCT [PASS Webinar Video](https://youtu.be/npoORzfP7rw)
