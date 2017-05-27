@@ -52,7 +52,8 @@ These are essentially helper functions.  Some of them are used by other PowerUpS
 	Invoke-SqlOSCmdAgentJsscript
 	Invoke-SqlOSCmdAgentOther
 	Invoke-SqlOSCmdAssemblyXP             		
-	Invoke-SqlOSCmdServerLinkMd			
+	Invoke-SqlOSCmdServerLinkMd
+	Invoke-SqlOSCmdSpocreate		
 	Invoke-SqlOSCmdSsisExecuteProcessTask
 	Enable-FullRegRead
 	Disable-FullRegRead
