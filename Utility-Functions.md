@@ -16,10 +16,14 @@ These are essentially helper functions.  Some of them are used by other PowerUpS
 |Get-SQLServerLoginDefaultPw|Based on the instance name, test if SQL Server is configured with default passwords.
 |Create-SQLFileXpDll|Used to generate DLLs that can be imported to create a custom stored procedure that executes OS commands
 |Create-SQLFileCLRDll|Used to generate DLLs that can be imported to create a CLR stored procedure that executes OS commands.  It also generates a file containing TSQL code for creating the procedure without the DLL.
+|Get-SQLAssemblyFile|Returns imported assembly file information for each database. It can also be used to export existing CLR assembly file imports back to a DLL file.|
 
 **Examples:** 
 
 	Get-SQLFuzzServerLogin -Verbose -Instance "SQLSVR1\Instance1"
+	Get-SQLAssemblyFile -Verbose -Instance SQLServer1\Instance1 -ExportFolder c:\temp
+
+
 
 **Roadmap:**
 
