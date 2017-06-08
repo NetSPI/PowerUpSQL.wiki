@@ -10,6 +10,7 @@ These are the functions used to quickly dump database information, audit for com
 |Invoke-SQLOSCmd|Run OS commands as the SQL Server service account via xp_cmdshell. Typically requires sysadmin privileges.|No|
 |Invoke-SQLOSCmdCLR|Run OS commands as the SQL Server service account via CLR assemblies.  Does not require reading a DLL from disk. Typically requires sysadmin privileges.|No
 |Invoke-SQLOSCmdOle|Run OS commands as the SQL Server service account via Ole Automation Procedures.  Does not require reading a DLL from disk. Typically requires sysadmin privileges.|No
+|Invoke-SQLOSCmdR|Run OS commands as the SQL Server service account via external scripting using R.  Does not require reading a DLL from disk. Typically requires sysadmin privileges.|No
 
 **Examples:**
 
