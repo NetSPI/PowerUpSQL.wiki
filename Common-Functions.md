@@ -27,7 +27,8 @@ These functions are used for common information gathering tasks.  Similar to cor
 |Get-SQLServerRoleMember|Returns SQL Server role member information from target SQL Servers.|
 |Get-SQLServiceAccount|Returns a list of service account names for SQL Servers services by querying the registry with xp_regread.  This can be executed against remote systems.|
 |Get-SQLSession|Returns active sessions from target SQL Servers.|
-|Get-SQLStoredProcure|Returns stored procedures from target SQL Servers.|	
+|Get-SQLStoredProcedure|Returns stored procedures from target SQL Servers.|	
+|Get-SQLStoredProcedureCLR|Returns stored procedures created from CLR assemblies.  Supports exporting them to DLLs.|
 |Get-SQLSysadminCheck|Check if login is has sysadmin privilege on the target SQL Servers.|
 |Get-SQLTable|Returns table information from target SQL Servers.|
 |Get-SQLTriggerDdl|Returns DDL trigger information from target SQL Servers.  This includes logon triggers.|
