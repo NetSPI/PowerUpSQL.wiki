@@ -2,7 +2,7 @@
 
 * [Overview](https://github.com/NetSPI/PowerUpSQL/wiki/Overview-of-PowerUpSQL)
 * [Setup](https://github.com/NetSPI/PowerUpSQL/wiki/Setting-Up-PowerUpSQL)
-* [Cheat Sheets](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheets)
+* [Cheat Sheets](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
 
 ## Function Categories
 
