@@ -49,4 +49,5 @@ Below is a list of some of the most common PowerUpSQL functions used during pent
 ## Misc Post Exploitation Cheats
 |Description|Command|
 |:--------------------------------|:-----------|
-|Export all custom CLR assemblies to DLLs|`$Results = Get-SQLStoredProcedureCLR -Verbose -Instance Server1\Instance1 -Username sa -Password 'P@ssword!' -ExportFolder c:\temp` <br>`$Results \| Out-GridView`
+|Export all custom CLR assemblies to DLLs. Can be decompiled offline. Often contain passwords and can be backdoored.|`$Results = Get-SQLStoredProcedureCLR -Verbose -Instance Server1\Instance1 -Username sa -Password 'P@ssword!' -ExportFolder c:\temp` <br>`$Results \| Out-GridView`
+|Dump contents of Agent jobs. Often contain passwords. Verbose output includes job summary data.|`$Results = Get-SQLAgentJob -Verbose -Instance Server1\Instance1 -Username sa -Password 'P@ssword!' ` <br>or<br>`$Results = Get-SQLInstanceDomain -Verbose \| Get-SQLAgentJob -Verbose -Username sa -Password 'P@ssword!'`<br>`$Results \| Out-GridView`
