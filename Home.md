@@ -1,20 +1,57 @@
-## ![alt tag](https://github.com/NetSPI/PowerUpSQL/blob/master/images/powerupsql-large.png)
-### A PowerShell Toolkit for Attacking SQL Server
+![PowerUpSQLLogo](https://github.com/NetSPI/PowerUpSQL/blob/master/images/powerupsql-large.png)
+<BR>
+**A PowerShell Toolkit for Attacking SQL Server**
 
-The PowerUpSQL module includes functions that support SQL Server discovery, auditing for common weak configurations, and privilege escalation on scale.  It is intended to be used during internal penetration tests and red team engagements. However, PowerUpSQL also includes many functions that could be used by administrators to quickly inventory the SQL Servers in their ADS domain.
+## Introduction
+Below are a few resources to get you started with PowerUpSQL!
+* [Overview](https://github.com/NetSPI/PowerUpSQL/wiki/Overview-of-PowerUpSQL)
+* [Setup](https://github.com/NetSPI/PowerUpSQL/wiki/Setting-Up-PowerUpSQL)
+* [Cheat Sheets](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
 
-**PowerUpSQL was designed with six objectives in mind:**
-* Easy Server Discovery: Discovery functions can be used to blindly identify local, domain, and non-domain SQL Server instances on scale.
-* Easy Server Auditing: The Invoke-SQLAudit function can be used to audit for common high impact vulnerabilities and weak configurations using the current login's privileges.  Also, Invoke-SQLDumpInfo can be used to quickly inventory databases, privileges, and other information.
-* Easy Server Exploitation: The Invoke-SQLEscalatePriv function attempts to obtain sysadmin privileges using identified vulnerabilities. 
-* Scalability: Multi-threading is supported on core functions so they can be executed against many SQL Servers quickly.
-* Flexibility: PowerUpSQL functions support the PowerShell pipeline so they can be used together, and with other scripts.
-* Portability: Default .net libraries are used and there are no dependencies on SQLPS or the SMO libraries. Functions have also been designed so they can be run independently. As a result, it's easy to use on any Windows system with PowerShell v3 installed.
+## Function Categories
+Below is a list of PowerUpSQL functions categories. The categories are loosely mapped to common SQL Server attack workflows.  Each page contains a list of the associated functions that can be used during testing.  
+* [Discovery](https://github.com/NetSPI/PowerUpSQL/wiki/Discovery-Functions)
+* [Audit](https://github.com/NetSPI/PowerUpSQL/wiki/Audit-Functions)
+* [Attack](https://github.com/NetSPI/PowerUpSQL/wiki/Primary-Attack-Functions)
+* [Password Recovery](https://github.com/NetSPI/PowerUpSQL/wiki/Password-Recovery-Functions)
+* [Persistence](https://github.com/NetSPI/PowerUpSQL/wiki/Persistence-Functions)
+* [Data Exfiltration](https://github.com/NetSPI/PowerUpSQL/wiki/Data-Exfiltration-Functions)
+* [Core](https://github.com/NetSPI/PowerUpSQL/wiki/Core-Functions)
+* [Common](https://github.com/NetSPI/PowerUpSQL/wiki/Common-Functions)
+* [Utility](https://github.com/NetSPI/PowerUpSQL/wiki/Utility-Functions)
+* [Third Party](https://github.com/NetSPI/PowerUpSQL/wiki/Third-Party-Functions)
 
+## PowerUpSQL Talks
+Below PowerUpSQL presentation slides.  Most of them also cover general SQL Server security topics.
+* 2017 May [Secure360 Slides](https://www.slideshare.net/nullbind/2017-secure360-hacking-sql-server-on-scale-with-powershell)
+* 2017 May [THOTCON Slides](https://www.slideshare.net/nullbind/2017-thotcon-hacking-sql-servers-on-scale-with-powershell)
+* 2016 OCT [Arcticcon Slides](http://www.slideshare.net/nullbind/2016-arcticcon-hacking-sql-server-on-scale-with-powershell-v2)
+* 2016 OCT [PASS Webinar Video](https://youtu.be/npoORzfP7rw)
+* 2016 SEPT [DerbyCon6 Slides](http://www.slideshare.net/nullbind/derbycon2016-hacking-sql-server-on-scale-with-powershell)
+* 2016 SEPT [DerbyCon6 Video](https://www.youtube.com/watch?v=xLbPztByc8M)
 
-### Module Information
-* Author: Scott Sutherland (@_nullbind), NetSPI - 2016
-* Major Contributors: Antti Rantasaari and Eric Gruber (@egru)
-* Contributors: Alexander Leary (@0xbadjuju), @leoloobeek, Mike Manzotti (@mmanzo_), and @ktaranov
-* License: BSD 3-Clause
-* Required Dependencies: None
+## PowerUpSQL Blogs
+Below is a list of PowerUpSQL blogs. Each blog is focused on performing a specific SQL Server attack using PowerUpSQL.
+
+* [Introduction to PowerUpSQL](https://blog.netspi.com/powerupsql-powershell-toolkit-attacking-sql-server/)
+* [Blindly Discover SQL Server Instances](https://blog.netspi.com/blindly-discover-sql-server-instances-powerupsql/)
+* [Finding Sensitive Data on Domain SQL Servers](https://blog.netspi.com/finding-sensitive-data-domain-sql-servers-using-powerupsql/)
+* [Finding Weak Passwords for Domain SQL Servers on Scale](https://blog.netspi.com/identifying-domain-sql-servers-configured-with-weak-passwords-on-scale-using-powerupsql/)
+* [Get Sysadmin as Local Admin] (https://blog.netspi.com/get-sql-server-sysadmin-privileges-local-admin-powerupsql/)
+* [Get Windows Auto Login Passwords via SQL Server](https://blog.netspi.com/get-windows-auto-login-passwords-via-sql-server-powerupsql/)
+* [Establishing Registry Persistence via SQL Server](https://blog.netspi.com/establishing-registry-persistence-via-sql-server-powerupsql/)
+* [Crawling SQL Server Links](https://blog.netspi.com/sql-server-link-crawling-powerupsql/)
+* [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
+
+## PowerUpSQL Videos
+Below is a list of PowerUpSQL videos. Each video is focused on performing a specific SQL Server attack using PowerUpSQL.
+
+* [Discover SQL Server Instances](https://www.youtube.com/watch?v=HFYdGgOb32o)
+* [Audit Configurations](https://www.youtube.com/watch?v=b1gb3v1WWmo)
+* [SQL Login to Sysadmin-Auto](https://www.youtube.com/watch?v=gPbxLqSdiuk)
+* [SQL Login to Sysadmin-LoginEnum+PwGuess](https://vimeo.com/216061453)
+* [SQL Login to Sysadmin-Link Crawling 1](https://www.youtube.com/watch?v=7_5E0enLQ9U)
+* [SQL Login to Sysadmin-Link Crawling 2](https://vimeo.com/216061423)
+* [SQL Login to OS Admin-UNC Path Injection](https://www.youtube.com/watch?v=a07OcFkeu8w)
+* [OS Admin to Sysadmin-Impersonation](https://vimeo.com/216061463)
+* [Find Sensitive Data](https://www.youtube.com/watch?v=EfQHaYu_OyU)
