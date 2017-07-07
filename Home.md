@@ -1,6 +1,11 @@
 ![PowerUpSQLLogo](https://github.com/NetSPI/PowerUpSQL/blob/master/images/powerupsql-large.png)
 <BR>
 **A PowerShell Toolkit for Attacking SQL Server**
+* Author: Scott Sutherland (@_nullbind), NetSPI - 2016
+* Major Contributors: Antti Rantasaari and Eric Gruber (@egru)
+* Contributors: Alexander Leary (@0xbadjuju), @leoloobeek, Mike Manzotti (@mmanzo_), and @ktaranov
+* License: BSD 3-Clause
+* Required Dependencies: None
 
 ## Introduction
 Below are a few resources to get you started with PowerUpSQL!
