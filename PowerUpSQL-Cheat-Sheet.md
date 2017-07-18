@@ -57,5 +57,5 @@ Below is a list of some of the most common PowerUpSQL functions used during pent
 |Description|Command|
 |:--------------------------------|:-----------|
 |Export all custom CLR assemblies to DLLs. They can be decompiled offline, and often contain passwords. Also, they can be backdoored without too much effort.|`$Results = Get-SQLStoredProcedureCLR -Verbose -Instance Server1\Instance1 -Username sa -Password 'P@ssword!' -ExportFolder c:\temp` <br>`$Results \| Out-GridView`
-|Create a SQL command that can be used to import an existing (or backdoored) CLR assembly.|`Create-SQLFileCLRDll -Verbose -SourceDllPath c:\temp\evil.dll`
+|Create a SQL command that can be used to import an existing (or backdoored) CLR assembly.|`Create-SQLFileCLRDll -Verbose -SourceDllPath c:\temp\evil.dll` <br> Blog: https://blog.netspi.com/attacking-sql-server-clr-assemblies/
 |Create a DLL and SQL command that can be used to import a CLR assembly to execute OS commands.| `Create-SQLFileCLRDll -Verbose -ProcedureName runcmd -OutDir c:\temp -OutFile evil`
