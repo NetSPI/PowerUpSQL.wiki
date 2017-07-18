@@ -22,7 +22,7 @@ Below is a list of some of the most common PowerUpSQL functions used during pent
 ## SQL Server Information Gathering
 |Description|Command|
 |:--------------------------------|:-----------|
-|Get server information | Get information from a single server <br> `Get-SQLServerInfo -Verbose -Instance SQLServer1\Instance1` <br><br> Get information from domain servers <br> `$ServerInfo = Get-SQLInstanceDomain \| Get-SQLServerInfoThreaded -Verbose -Threads 10` <br> `$ServerInfo`
+|Get server information | Get information from a single server <br> `Get-SQLServerInfo -Verbose -Instance SQLServer1\Instance1` <br><br> Get information from domain servers <br> `$ServerInfo = Get-SQLInstanceDomain \| Get-SQLServerInfoThreaded -Verbose -Threads 10` <br> `$ServerInfo` <br><br> Note: Running this against domain systems can reveal where Domain Users have sysadmin privileges.
 
 ## SQL Server Privilege Escalation Cheats
 |Description|Command|
