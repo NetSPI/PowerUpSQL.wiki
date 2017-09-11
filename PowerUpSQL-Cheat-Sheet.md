@@ -36,6 +36,7 @@ Below is a list of some of the most common PowerUpSQL functions used during pent
 |Execute OS commands: CLR | `$Targets \| Invoke-SQLOSCLR -Verbose -Command "Whoami"`
 |Execute OS commands: Ole Automation Procedures | `$Targets \| Invoke-SQLOSOle -Verbose -Command "Whoami"`
 |Execute OS commands: External Scripting - R | `$Targets \| Invoke-SQLOSR -Verbose -Command "Whoami"`
+|Execute OS commands: External Scripting - Python | `$Targets \| Invoke-SQLOSPython -Verbose -Command "Whoami"`
 |Execute OS commands: Agent Job - CmdExec | `$Targets \| Invoke-SQLOSCmdAgentJob -Verbose -SubSystem CmdExec -Command "echo hello > c:\windows\temp\test1.txt"`
 |Execute OS commands: Agent Job - PowerShell | `$Targets \| Invoke-SQLOSCmdAgentJob -Verbose -SubSystem PowerShell -Command 'write-output "hello world" \| out-file c:\windows\temp\test2.txt' -Sleep 20`
 |Execute OS commands: Agent Job - VBScript | `$Targets \| Invoke-SQLOSCmdAgentJob -Verbose -SubSystem VBScript -Command 'c:\windows\system32\cmd.exe /c echo hello > c:\windows\temp\test3.txt'`
