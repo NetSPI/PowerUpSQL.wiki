@@ -46,18 +46,11 @@ These are essentially helper functions.  Some of them are used by other PowerUpS
 	Get-SQLUploadFileAgent				
 	Get-SQLUploadFileAssembly             		
 	Get-SQLUploadFileServerLink             	
-	Get-SQLUploadFileXpCmdshell             	
+	Get-SQLUploadFileXpCmdshell  
+	Invoke-SqlOSCmdServerLinkMd           	
 	Invoke-SqlOSCmdAdHoQueryMd			            	
 	Invoke-SqlOSCmdAgentAnalysis			
-	Invoke-SqlOSCmdAgentCmdExec			
-	Invoke-SqlOSCmdAgentPs		
-	Invoke-SqlOSCmdAgentActiveX	
-	Invoke-SqlOSCmdAgentVbscript			
-	Invoke-SqlOSCmdAgentJsscript
-	Invoke-SqlOSCmdAgentOther
-	Invoke-SqlOSCmdAssemblyXP             		
-	Invoke-SqlOSCmdServerLinkMd
-	Invoke-SqlOSCmdSpocreate		
-	Invoke-SqlOSCmdSsisExecuteProcessTask
+	Invoke-SqlOSCmdAgentOther            		
+	Invoke-SqlOSCmdAgentSsisExecuteProcessTask		
 	Enable-FullRegRead
 	Disable-FullRegRead
