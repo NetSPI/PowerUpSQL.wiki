@@ -11,6 +11,7 @@ These are the functions used to quickly dump database information, audit for com
 |Invoke-SQLOSCmdCLR|Run OS commands as the SQL Server service account via CLR assemblies.  Does not require reading a DLL from disk. Typically requires sysadmin privileges.|No
 |Invoke-SQLOSCmdOle|Run OS commands as the SQL Server service account via Ole Automation Procedures.  Does not require reading a DLL from disk. Typically requires sysadmin privileges.|No
 |Invoke-SQLOSCmdR|Run OS commands as the SQL Server service account via external scripting using R.  Does not require reading a DLL from disk. Typically requires sysadmin privileges.|No
+|Invoke-SQLOSCmdPython|Run OS commands as the SQL Server service account via external scripting using Python.  Does not require reading a DLL from disk. Typically requires sysadmin privileges.|No
 |Invoke-SQLOSCmdAgentJob|Run OS commands as the SQL Server Agent service account via Agent Jobs from the CMDExec, PowerShell, ActiveX:JScript, and ActiveX:VBScript subsystems.  Does not require reading a DLL from disk. Typically requires sysadmin privileges.|No
 
 **Examples:**
