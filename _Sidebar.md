@@ -37,6 +37,7 @@
 * [Establishing Registry Persistence via SQL Server](https://blog.netspi.com/establishing-registry-persistence-via-sql-server-powerupsql/)
 * [Crawling SQL Server Links](https://blog.netspi.com/sql-server-link-crawling-powerupsql/)
 * [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
+* [Attacking SQL Server CLR](https://blog.netspi.com/attacking-sql-server-clr-assemblies/)
 
 ## PowerUpSQL Videos
 
