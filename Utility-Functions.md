@@ -17,6 +17,7 @@ These are essentially helper functions.  Some of them are used by other PowerUpS
 |Create-SQLFileXpDll|Used to generate DLLs that can be imported to create a custom stored procedure that executes OS commands
 |Create-SQLFileCLRDll|Used to generate DLLs that can be imported to create a CLR stored procedure that executes OS commands.  It also generates a file containing TSQL code for creating the procedure without the DLL.
 |Get-SQLAssemblyFile|Returns imported assembly file information for each database. It can also be used to export existing CLR assembly file imports back to a DLL file.|
+|Get-SQLDomainUser|Use OLE DB ADSI connections to grab a list of domain users via SQL Server links (OpenQuery) and adhoc queries (OpenRowSet).|
 
 **Examples:** 
 
