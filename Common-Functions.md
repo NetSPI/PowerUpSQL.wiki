@@ -35,6 +35,7 @@ These functions are used for common information gathering tasks.  Similar to cor
 |Get-SQLTriggerDml|Returns DML trigger information from target SQL Servers.|
 |Get-SQLView|Returns view information from target SQL Servers.|
 |Get-SQLLocalAdminCheck|Checks if the current Windows user has local administrator privileges and is running in an elevated process on the system.|
+|Get-SQLOleDbProvder| Returns a list of OLE DB providers install on the server and their properties.  Requires Sysadmin.|
 
 **Examples:**
 
