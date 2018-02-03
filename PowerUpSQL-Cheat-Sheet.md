@@ -5,8 +5,8 @@ Below is a list of some of the most common PowerUpSQL functions used during pent
 |:--------------------------------|:-----------|
 |Discover Local SQL Server Instances |`Get-SQLInstanceLocal -Verbose`
 |Discover Remote SQL Server Instances | UDP Broadcast Ping <br> `Get-SQLInstanceBroadcast -Verbose` <br><br> UDP Port Scan <br>`Get-SQLInstanceScanUDPThreaded -Verbose -ComputerName SQLServer1` <br><br> Get the instance list from a file<br>`Get-SQLInstanceFile -FilePath c:\temp\computers.txt \| Get-SQLInstanceScanUDPThreaded -Verbose`
-|Discover domain SQL Server Instances | `Get-SQLInstanceDomain -Verbose`
-|Discover domain SQL Server Instance using alternative domain credentials|`runas /noprofile /netonly /user:domain\user PowerShell.exe`<br>`import-module PowerUpSQL.psd1`<br>`Get-SQLInstanceDomain -Verbose -DomainController 192.168.1.1 -Username domain\user -password P@ssword123`
+|Discover Active Directory Domain SQL Server Instances | `Get-SQLInstanceDomain -Verbose`
+|Discover Active Directory Domain SQL Server Instances using alternative domain credentials|`runas /noprofile /netonly /user:domain\user PowerShell.exe`<br>`import-module PowerUpSQL.psd1`<br>`Get-SQLInstanceDomain -Verbose -DomainController 192.168.1.1 -Username domain\user -password P@ssword123`
 |List SQL Servers using a specific domain account| `Get-SQLInstanceDomain -Verbose -DomainAccount SQLSvc`
 |List shared domain user SQL Server service accounts|`Get-SQLInstanceDomain -Verbose \| Group-Object DomainAccount \| Sort-Object count -Descending \| select Count,Name \| Where-Object {($_.name -notlike "*$") -and ($_.count -gt 1) }`
 
