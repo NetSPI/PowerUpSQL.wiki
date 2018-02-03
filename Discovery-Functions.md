@@ -7,6 +7,7 @@ These functions can be used for enumerating SQL Server instances.  Discovered in
 |Get-SQLInstanceDomain|Returns a list of SQL Server instances discovered by querying a domain controller for systems with registered MSSQL service principal names.  The function will default to the current user's domain and logon server, but an alternative domain controller can be provided. UDP scanning of management servers is optional.|
 |Get-SQLInstanceScanUDP|Returns SQL Server instances from UDP scan results.|
 |Get-SQLInstanceScanUDPThreaded|Returns SQL Server instances from UDP scan results and supports threading.|
+|Get-SQLInstanceBroadcast|Returns SQL Server instances on the local network by sending a UDP request to the broadcast address of the subnet and parsing responses.|
 
 **Examples:**
 	
@@ -19,7 +20,6 @@ These functions can be used for enumerating SQL Server instances.  Discovered in
 **Roadmap:**
 	
 	Get-SQLInstanceScanTCP - Returns SQL Server instances from TCP scan results.
-	Get-SQLInstanceBroadcast - Returns SQL Server instances from UDP broadcast.
 	Get-SQLInstanceAzure - Returns SQL Server instances from Azure environments.
 	Get-SQLInstanceAzureFuzz - Returns SQL Server instances from Azure environments via blind dictionary attack. (x.databases.windows.net)
 
