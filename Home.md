@@ -56,3 +56,4 @@ Below is a list of PowerUpSQL videos. Each video is focused on performing a spec
 * [SQL Login to OS Admin-UNC Path Injection](https://www.youtube.com/watch?v=a07OcFkeu8w)
 * [OS Admin to Sysadmin-Impersonation](https://vimeo.com/216061463)
 * [Find Sensitive Data](https://www.youtube.com/watch?v=EfQHaYu_OyU)
+* [DerbyCon 2017 Talk](https://m.youtube.com/watch?v=A_KC6q1vEr0)
