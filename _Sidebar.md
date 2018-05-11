@@ -33,6 +33,7 @@
 * [Blindly Discover SQL Server Instances](https://blog.netspi.com/blindly-discover-sql-server-instances-powerupsql/)
 * [Finding Sensitive Data on Domain SQL Servers](https://blog.netspi.com/finding-sensitive-data-domain-sql-servers-using-powerupsql/)
 * [Finding Weak Passwords for Domain SQL Servers on Scale](https://blog.netspi.com/identifying-domain-sql-servers-configured-with-weak-passwords-on-scale-using-powerupsql/)
+* [Finding Default Passwords Associated with Application Specific Instances](https://blog.netspi.com/attacking-application-specific-sql-server-instances/)
 * [Get Windows Auto Login Passwords via SQL Server](https://blog.netspi.com/get-windows-auto-login-passwords-via-sql-server-powerupsql/)
 * [Establishing Registry Persistence via SQL Server](https://blog.netspi.com/establishing-registry-persistence-via-sql-server-powerupsql/)
 * [Crawling SQL Server Links](https://blog.netspi.com/sql-server-link-crawling-powerupsql/)
@@ -48,6 +49,5 @@
 * [SQL Login to Sysadmin-Link Crawling 1](https://www.youtube.com/watch?v=7_5E0enLQ9U)
 * [SQL Login to Sysadmin-Link Crawling 2](https://vimeo.com/216061423)
 * [SQL Login to OS Admin-UNC Path Injection](https://www.youtube.com/watch?v=a07OcFkeu8w)
-
 * [OS Admin to Sysadmin-Impersonation](https://vimeo.com/216061463)
 * [Find Sensitive Data](https://www.youtube.com/watch?v=EfQHaYu_OyU)
