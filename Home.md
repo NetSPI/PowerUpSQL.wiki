@@ -22,7 +22,7 @@ Below is a list of PowerUpSQL function categories. The categories are loosely ma
 
 ## PowerUpSQL Talks
 Below PowerUpSQL presentation slides.  Most of them also cover general SQL Server security topics.
-* 2017 SEPT [DerbyCon7 Slides] (https://www.slideshare.net/nullbind/beyond-xpcmdshell-owning-the-empire-through-sql-server)
+* 2017 SEPT [DerbyCon7 Slides](https://www.slideshare.net/nullbind/beyond-xpcmdshell-owning-the-empire-through-sql-server)
 * 2017 May [Secure360 Slides](https://www.slideshare.net/nullbind/2017-secure360-hacking-sql-server-on-scale-with-powershell)
 * 2017 May [THOTCON Slides](https://www.slideshare.net/nullbind/2017-thotcon-hacking-sql-servers-on-scale-with-powershell)
 * 2016 OCT [Arcticcon Slides](http://www.slideshare.net/nullbind/2016-arcticcon-hacking-sql-server-on-scale-with-powershell-v2)
