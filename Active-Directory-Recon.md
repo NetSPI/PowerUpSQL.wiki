@@ -36,10 +36,10 @@ The functions listed below use the OLE DB ADSI provider to query Active Director
 	Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -UseAdHoc 
 
 	LDAP query will run as the current domain user using an ad-hoc query, but the SQL login provided must be a sysadmin.
-	Get-SQLDomainUser -Verbose -Instance NETSPI-419-SSU\SQLSERVER2017 -Username sa -Password 'abc$123!' -UseAdHoc  
+	Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -Username sa -Password 'Pass123!' -UseAdHoc  
 
 	LDAP query will run as the provided domain user using a SQL Server link, but assumes that current domain user is a sysadmin.	
-	Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -LinkUsername 'demo\administrator' -LinkPassword 'Wecandoitnow!'
+	Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -LinkUsername 'demo\administrator' -LinkPassword 'BestPasswordEver!'
 
 	LDAP query will run as the provided domain user using a SQL Server link, but the SQL login provided must be a sysadmin.
 	Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -Username sa -Password 'Pass123!' -LinkUsername 'demo\administrator' -LinkPassword 'BestPasswordEver!' 
