@@ -10,6 +10,7 @@ Below are a few resources to get you started with PowerUpSQL!
 ## Function Categories
 Below is a list of PowerUpSQL function categories. The categories are loosely mapped to common SQL Server attack workflows.  Each page contains a list of the associated functions that can be used during testing.  
 * [Discovery](https://github.com/NetSPI/PowerUpSQL/wiki/Discovery-Functions)
+* [Active Directory Recon](https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon)
 * [Audit](https://github.com/NetSPI/PowerUpSQL/wiki/Audit-Functions)
 * [Attack](https://github.com/NetSPI/PowerUpSQL/wiki/Primary-Attack-Functions)
 * [Password Recovery](https://github.com/NetSPI/PowerUpSQL/wiki/Password-Recovery-Functions)
