@@ -1,4 +1,4 @@
-Using the OLE DB ADSI provider, these function can be used to query Active Directory for a list of domain users, computer, and other configuration information.  Each function can execute the LDAP query through a SQL Server link (OpenQuery) or AdHoc query (OpenRowset).  Use the -UseAdHoc flag to switch between modes. All function require the sysadmin role or the privileges to execute an ad-hoc query or create a link.
+The functions listed below use the OLE DB ADSI provider to query Active Directory for a list of domain users, computers, and other configuration information.  Each function can execute the LDAP query through a SQL Server link (OpenQuery) or AdHoc query (OpenRowset).  Use the -UseAdHoc flag to switch between modes. All functions require the sysadmin role, or the privileges to execute an ad-hoc query or create a link.
 
 |Function Name                 |Description |Obtains Sysadmin Privs|
 |:-----------------------------|:-----------|:---------|
