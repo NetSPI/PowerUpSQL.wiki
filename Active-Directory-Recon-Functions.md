@@ -31,7 +31,7 @@ Important Note: All functions require the sysadmin role.
 
 If you're interested in a cheatsheet with additional LDAP queries check out out this [Microsoft article on ldap filters](https://social.technet.microsoft.com/wiki/contents/articles/5392.active-directory-ldap-syntax-filters.aspx).  Also, this Microsoft article provides a basic overview of the [Active Directory object model](https://technet.microsoft.com/en-us/library/dn910986(v=wps.630).aspx).
 
-## **Linked Server Examples:** 
+## **Linked Server Command Examples:** 
 
 Connect to the SQL Server with the **current Windows/Domain user**. Create a linked server for LDAP queries. Authenticate to LDAP as the **current Windows/Domain user**. The current Windows/Domain user must be a member of the sysadmin role.
 
@@ -41,7 +41,7 @@ Connect to the SQL Server with any **sysadmin login**. Create a linked server fo
 
 `Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -Username sa -Password 'Pass123!' -LinkUsername 'demo\administrator' -LinkPassword 'BestPasswordEver!'`
 
-## **Ad Hoc Query Examples:** 
+## **Ad Hoc Query Command Examples:** 
 
 Connect to the SQL Server with the current **Windows/Domain user**. Create an ad hoc query to connect to LDAP. Authenticate to LDAP as the **current Windows/Domain user**. The current Windows/Domain user must be a member of the sysadmin role.
 
@@ -54,3 +54,9 @@ Connect to the SQL Server with the **sa login**. Create an ad hoc query to conne
 Connect to the SQL Server with the **sa login**. Create an ad hoc query to connect to LDAP.  Authenticate to LDAP as **SQL Server service account**. 
  
 `Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -UseAdHoc -Username sa -Password 'Pass123!' `		
+
+## Example Images
+![ADSQueryLinkedServer](https://github.com/NetSPI/PowerUpSQL/blob/master/images/ADS_Query_LinkServer.png)       
+<br> 
+![ADSQueryAdHoc](https://github.com/NetSPI/PowerUpSQL/blob/master/images/ADS_Query_AdHoc.png)
+<br> 
