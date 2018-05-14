@@ -37,6 +37,8 @@ Connect to the SQL Server with the **current Windows/Domain user**. Create a lin
 
 `Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014`
 
+![ADSQueryLinkedServer](https://github.com/NetSPI/PowerUpSQL/blob/master/images/ADS_Query_LinkServer.png)       
+
 Connect to the SQL Server with any **sysadmin login**. Create a linked server for LDAP queries. Authenticate to LDAP using the **Windows/Domain credentials** provided in the LinkUsername and LinkPassword parameters.
 
 `Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -Username sa -Password 'Pass123!' -LinkUsername 'demo\administrator' -LinkPassword 'BestPasswordEver!'`
@@ -47,6 +49,8 @@ Connect to the SQL Server with the current **Windows/Domain user**. Create an ad
 
 `Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -UseAdHoc`
 
+![ADSQueryAdHoc](https://github.com/NetSPI/PowerUpSQL/blob/master/images/ADS_Query_AdHoc.png)
+
 Connect to the SQL Server with the **sa login**. Create an ad hoc query to connect to LDAP.  Authenticate to LDAP using the **Windows/Domain credentials** provided in the LinkUsername and LinkPassword parameters.
 
 `Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -UseAdHoc -Username sa -Password 'Pass123!' -LinkUsername 'demo\administrator' -LinkPassword 'BestPasswordEver!'`
@@ -54,9 +58,3 @@ Connect to the SQL Server with the **sa login**. Create an ad hoc query to conne
 Connect to the SQL Server with the **sa login**. Create an ad hoc query to connect to LDAP.  Authenticate to LDAP as **SQL Server service account**. 
  
 `Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -UseAdHoc -Username sa -Password 'Pass123!' `		
-
-## Example Images
-![ADSQueryLinkedServer](https://github.com/NetSPI/PowerUpSQL/blob/master/images/ADS_Query_LinkServer.png)       
-<br> 
-![ADSQueryAdHoc](https://github.com/NetSPI/PowerUpSQL/blob/master/images/ADS_Query_AdHoc.png)
-<br> 
