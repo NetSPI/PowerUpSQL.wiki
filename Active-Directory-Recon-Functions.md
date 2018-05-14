@@ -1,7 +1,6 @@
 The PowerUpSQL functions listed below use the [OLE DB ADSI provider](https://docs.microsoft.com/en-us/sql/ado/guide/appendixes/microsoft-ole-db-provider-for-microsoft-active-directory-service?view=sql-server-2017)  to query Active Directory for domain users, computers, and other configuration information through SQL Server queries.  Each function can execute it's LDAP queries through a [Linked Server](https://docs.microsoft.com/en-us/sql/relational-databases/linked-servers/linked-servers-database-engine?view=sql-server-2017) ([OPENQUERY](https://docs.microsoft.com/en-us/sql/t-sql/functions/openquery-transact-sql?view=sql-server-2017)) or [ad hoc query](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/ad-hoc-distributed-queries-server-configuration-option?view=sql-server-2017) ([OPENROWSET](https://docs.microsoft.com/en-us/sql/t-sql/functions/openrowset-transact-sql?view=sql-server-2017)).  
 
-Important Notes: 
-* All functions require the sysadmin role.
+Important Note: All functions require the sysadmin role.
 
 |Function Name                 |Description |
 |:-----------------------------|:-----------|
@@ -32,20 +31,26 @@ Important Notes:
 
 If you're interested in a cheatsheet with additional LDAP queries check out out this [Microsoft article on ldap filters](https://social.technet.microsoft.com/wiki/contents/articles/5392.active-directory-ldap-syntax-filters.aspx).  Also, this Microsoft article provides a basic overview of the [Active Directory object model](https://technet.microsoft.com/en-us/library/dn910986(v=wps.630).aspx).
 
-**Examples:** 
+## **Linked Server Examples:** 
 
-	LDAP query will run as the SQL Server service account using an ad-hoc query, but assumes that the domain user is a sysadmin:
-	Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -UseAdHoc 
+Connect to the SQL Server with the **current Windows/Domain user**. Create a linked server for LDAP queries. Authenticate to LDAP as the **current Windows/Domain user**. The current Windows/Domain user must be a member of the sysadmin role.
 
-	LDAP query will run as the current domain user using an ad-hoc query, but the SQL login provided must be a sysadmin.
-	Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -Username sa -Password 'Pass123!' -UseAdHoc  
+`Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014`
 
-	LDAP query will run as the provided domain user using a SQL Server link, but assumes that current domain user is a sysadmin.	
-	Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -LinkUsername 'demo\administrator' -LinkPassword 'BestPasswordEver!'
+Connect to the SQL Server with any **sysadmin login**. Create a linked server for LDAP queries. Authenticate to LDAP using the **Windows/Domain credentials** provided in the LinkUsername and LinkPassword parameters.
 
-	LDAP query will run as the provided domain user using a SQL Server link, but the SQL login provided must be a sysadmin.
-	Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -Username sa -Password 'Pass123!' -LinkUsername 'demo\administrator' -LinkPassword 'BestPasswordEver!' 
-	
-**Roadmap:**
-	
-	TBD 
+`Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -Username sa -Password 'Pass123!' -LinkUsername 'demo\administrator' -LinkPassword 'BestPasswordEver!'`
+
+## **Ad Hoc Query Examples:** 
+
+Connect to the SQL Server with the current **Windows/Domain user**. Create an ad hoc query to connect to LDAP. Authenticate to LDAP as the **current Windows/Domain user**. The current Windows/Domain user must be a member of the sysadmin role.
+
+`Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -UseAdHoc`
+
+Connect to the SQL Server with the **sa login**. Create an ad hoc query to connect to LDAP.  Authenticate to LDAP using the **Windows/Domain credentials** provided in the LinkUsername and LinkPassword parameters.
+
+`Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -UseAdHoc -Username sa -Password 'Pass123!' -LinkUsername 'demo\administrator' -LinkPassword 'BestPasswordEver!'`
+
+Connect to the SQL Server with the **sa login**. Create an ad hoc query to connect to LDAP.  Authenticate to LDAP as **SQL Server service account**. 
+ 
+`Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -UseAdHoc -Username sa -Password 'Pass123!' `		
