@@ -7,7 +7,7 @@
 ## Function Categories
 
 * [Discovery](https://github.com/NetSPI/PowerUpSQL/wiki/Discovery-Functions)
-* [Active Directory Recon](https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon)
+* [Active Directory Recon](https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions)
 * [Audit](https://github.com/NetSPI/PowerUpSQL/wiki/Audit-Functions)
 * [Attack](https://github.com/NetSPI/PowerUpSQL/wiki/Primary-Attack-Functions)
 * [Password Recovery](https://github.com/NetSPI/PowerUpSQL/wiki/Password-Recovery-Functions)
