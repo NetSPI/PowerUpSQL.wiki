@@ -2,7 +2,6 @@ The PowerUpSQL functions listed below use the [OLE DB ADSI provider](https://doc
 
 Important Notes: 
 * All functions require the sysadmin role.
-* All functions will run in ad hoc mode unless an alternative set of domain credentials has been provided via the -LinkUsername and -LinkPassword parameters.
 
 |Function Name                 |Description |
 |:-----------------------------|:-----------|
