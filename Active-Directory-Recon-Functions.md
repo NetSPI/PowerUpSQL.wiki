@@ -1,6 +1,10 @@
 The PowerUpSQL functions listed below use the [OLE DB ADSI provider](https://docs.microsoft.com/en-us/sql/ado/guide/appendixes/microsoft-ole-db-provider-for-microsoft-active-directory-service?view=sql-server-2017)  to query Active Directory for domain users, computers, and other configuration information through SQL Server queries.  Each function can execute it's LDAP queries through a [Linked Server](https://docs.microsoft.com/en-us/sql/relational-databases/linked-servers/linked-servers-database-engine?view=sql-server-2017) ([OPENQUERY](https://docs.microsoft.com/en-us/sql/t-sql/functions/openquery-transact-sql?view=sql-server-2017)) or [ad hoc query](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/ad-hoc-distributed-queries-server-configuration-option?view=sql-server-2017) ([OPENROWSET](https://docs.microsoft.com/en-us/sql/t-sql/functions/openrowset-transact-sql?view=sql-server-2017)).  
 
-Important Note: All functions require the sysadmin role.
+Important Notes: 
+* All functions require the sysadmin role.
+* The OLE DB ADSI provider limitation: Multi-valued attributes cannot be retrieved ex. "description" or "memberof". Will cause "Could not convert the data value due to reasons other than sign mismatch or overflow."
+* The OLE DB ADSI provider limitation: Paging is not supported. The max results returned is limited to the value set by AD ex. default usually 1000 in Server 2012.
+
 
 |Function Name                 |Description |
 |:-----------------------------|:-----------|
