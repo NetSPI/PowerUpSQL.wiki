@@ -1,4 +1,4 @@
-The PowerUpSQL functions listed below use the [OLE DB ADSI provider](https://docs.microsoft.com/en-us/sql/ado/guide/appendixes/microsoft-ole-db-provider-for-microsoft-active-directory-service?view=sql-server-2017)  to query Active Directory for domain users, computers, and other configuration information through SQL Server queries.  Each function can execute it's LDAP queries through a [Linked Server](https://docs.microsoft.com/en-us/sql/relational-databases/linked-servers/linked-servers-database-engine?view=sql-server-2017) ([OPENQUERY](https://docs.microsoft.com/en-us/sql/t-sql/functions/openquery-transact-sql?view=sql-server-2017)) or [ad hoc query](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/ad-hoc-distributed-queries-server-configuration-option?view=sql-server-2017) ([OPENROWSET](https://docs.microsoft.com/en-us/sql/t-sql/functions/openrowset-transact-sql?view=sql-server-2017)).  
+The PowerUpSQL functions listed below use the [OLE DB ADSI provider](https://docs.microsoft.com/en-us/sql/ado/guide/appendixes/microsoft-ole-db-provider-for-microsoft-active-directory-service?view=sql-server-2017)  to query Active Directory for domain users, computers, and other configuration information through SQL Server queries.  Each function can execute it's LDAP queries through a [Linked Server](https://docs.microsoft.com/en-us/sql/relational-databases/linked-servers/linked-servers-database-engine?view=sql-server-2017) ([OPENQUERY](https://docs.microsoft.com/en-us/sql/t-sql/functions/openquery-transact-sql?view=sql-server-2017)) or [ad hoc query](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/ad-hoc-distributed-queries-server-configuration-option?view=sql-server-2017) ([OPENROWSET](https://docs.microsoft.com/en-us/sql/t-sql/functions/openrowset-transact-sql?view=sql-server-2017)). 
 
 Important Notes: 
 * All functions require the sysadmin role.
@@ -62,3 +62,7 @@ Connect to the SQL Server with the **sa login**. Create an ad hoc query to conne
 Connect to the SQL Server with the **sa login**. Create an ad hoc query to connect to LDAP.  Authenticate to LDAP as **SQL Server service account**. 
  
 `Get-SQLDomainUser -Verbose -Instance MSSQLSRV04\SQLSERVER2014 -UseAdHoc -Username sa -Password 'Pass123!' `		
+
+## **Credits:** 
+
+Huge thanks to Thomas Elling ([thomaselling](https://github.com/thomaselling)) for getting these functions off the ground!
