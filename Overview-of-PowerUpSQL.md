@@ -11,8 +11,8 @@ The PowerUpSQL module includes functions that support SQL Server discovery, audi
 * Portability: Default .net libraries are used and there are no dependencies on SQLPS or the SMO libraries. Functions have also been designed so they can be run independently. As a result, it's easy to use on any Windows system with PowerShell v3 installed.
 
 ### Author, Contributors, and License
-* Author: Scott Sutherland (@_nullbind), NetSPI - 2017
-* Major Contributors: Antti Rantasaari and Eric Gruber (@egru)
+* Author: Scott Sutherland (@_nullbind), NetSPI - 2018
+* Major Contributors: Antti Rantasaari, Eric Gruber (@egru), Thomas Elling (@thomaselling)
 * Contributors: Alexander Leary (@0xbadjuju), @leoloobeek, Andrew Luke(@Sw4mpf0x), Mike Manzotti (@mmanzo_), and @ktaranov
 * License: BSD 3-Clause
 * Required Dependencies: None
