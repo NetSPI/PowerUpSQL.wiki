@@ -46,6 +46,7 @@ Below is a list of PowerUpSQL blogs. Each blog is focused on performing a specif
 * [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
 * [Attacking SQL Server CLR](https://blog.netspi.com/attacking-sql-server-clr-assemblies/)
 * [Bypassing SQL Server Logon Trigger Restrictions](https://blog.netspi.com/bypass-sql-logon-triggers/)
+* [SQL Server as a C2](https://blog.netspi.com/databases-and-clouds-sql-server-as-a-c2/)
 
 ## PowerUpSQL Videos
 Below is a list of PowerUpSQL videos. Each video is focused on performing a specific SQL Server attack using PowerUpSQL.
