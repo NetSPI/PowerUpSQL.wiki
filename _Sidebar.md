@@ -40,6 +40,7 @@
 * [Crawling SQL Server Links](https://blog.netspi.com/sql-server-link-crawling-powerupsql/)
 * [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
 * [Attacking SQL Server CLR](https://blog.netspi.com/attacking-sql-server-clr-assemblies/)
+* [Bypassing SQL Server Logon Trigger Restrictions](https://blog.netspi.com/bypass-sql-logon-triggers/)
 
 ## PowerUpSQL Videos
 
