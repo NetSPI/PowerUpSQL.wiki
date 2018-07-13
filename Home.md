@@ -30,6 +30,7 @@ Below PowerUpSQL presentation slides.  Most of them also cover general SQL Serve
 * 2016 OCT [PASS Webinar Video](https://youtu.be/npoORzfP7rw)
 * 2016 SEPT [DerbyCon6 Slides](http://www.slideshare.net/nullbind/derbycon2016-hacking-sql-server-on-scale-with-powershell)
 * 2016 SEPT [DerbyCon6 Video](https://www.youtube.com/watch?v=xLbPztByc8M)
+* 2015 APR [OWASP AppSec](https://www.youtube.com/watch?v=jax4dE1UgB4)
 
 ## PowerUpSQL Blogs
 Below is a list of PowerUpSQL blogs. Each blog is focused on performing a specific SQL Server attack using PowerUpSQL.
