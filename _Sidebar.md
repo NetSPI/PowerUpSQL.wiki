@@ -41,6 +41,7 @@
 * [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
 * [Attacking SQL Server CLR](https://blog.netspi.com/attacking-sql-server-clr-assemblies/)
 * [Bypassing SQL Server Logon Trigger Restrictions](https://blog.netspi.com/bypass-sql-logon-triggers/)
+* [SQL Server as a C2] (https://blog.netspi.com/databases-and-clouds-sql-server-as-a-c2/)
 
 ## PowerUpSQL Videos
 
