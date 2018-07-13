@@ -47,6 +47,7 @@ Below is a list of PowerUpSQL blogs. Each blog is focused on performing a specif
 * [Attacking SQL Server CLR](https://blog.netspi.com/attacking-sql-server-clr-assemblies/)
 * [Bypassing SQL Server Logon Trigger Restrictions](https://blog.netspi.com/bypass-sql-logon-triggers/)
 * [SQL Server as a C2](https://blog.netspi.com/databases-and-clouds-sql-server-as-a-c2/)
+* [Dumping Active Directory Information with SQL Server](https://blog.netspi.com/dumping-active-directory-domain-info-with-powerupsql/)
 
 ## PowerUpSQL Videos
 Below is a list of PowerUpSQL videos. Each video is focused on performing a specific SQL Server attack using PowerUpSQL.
