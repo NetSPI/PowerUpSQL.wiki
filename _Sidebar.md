@@ -55,3 +55,4 @@
 * [SQL Login to OS Admin-UNC Path Injection](https://www.youtube.com/watch?v=a07OcFkeu8w)
 * [OS Admin to Sysadmin-Impersonation](https://vimeo.com/216061463)
 * [Find Sensitive Data](https://www.youtube.com/watch?v=EfQHaYu_OyU)
+* [Domain User to SQL Sysadmin - UNC Injection](https://youtu.be/Th3-lBc-J1I)
