@@ -27,6 +27,7 @@
 * 2016 OCT [PASS Webinar Video](https://youtu.be/npoORzfP7rw)
 * 2016 SEPT [DerbyCon6 Slides](http://www.slideshare.net/nullbind/derbycon2016-hacking-sql-server-on-scale-with-powershell)
 * 2016 SEPT [DerbyCon6 Video](https://www.youtube.com/watch?v=xLbPztByc8M)
+* 2015 APR [OWASP Slides](https://www.slideshare.net/nullbind/10-deadly-sins-of-sql-server-configuration-final)
 * 2015 APR [OWASP Video](https://www.youtube.com/watch?v=jax4dE1UgB4)
 
 ## PowerUpSQL Blogs
