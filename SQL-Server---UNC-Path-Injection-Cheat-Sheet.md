@@ -1,7 +1,9 @@
 **Summary**
+
 This is a list of native SQL Server functions/commands that support UNC path [injections] by default. The primary concern is that least privilege SQL/Windows logins will have the ability to perform UNC path injection attacks against the native SQL Server functions to obtain the NetNTLM password hash for the SQL Server service account. The SQL Server service account has sysadmin privileges by default in all versions of SQL Server.  As result, UNC path injection can be used as a semi-reliable privilege escalation technique if the password hash can be cracked offline or relayed to another server. 
 
 **General Recommendations**
+
 REVOKE default permissions from the public role that allows the execution of stored procedures/functions that can be used to perform UNC path injection.  Also, ensure that the MS16-136 patch has been applied to prevent exploitation of UNC path injection in the BACKUP and RESTORE functions.  Please note that no patch is available for SQL Server 2008 and prior.
 
 Note: This list is most likely not complete.
