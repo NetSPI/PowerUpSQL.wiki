@@ -9,9 +9,9 @@ REVOKE default permissions from the public role that allows the execution of sto
 Note: This list is most likely not complete.
 
 -----------------------------------------------------------------------
--- UNC Path Injections Executable by the Public Fixed Server Role 
------------------------------------------------------------------------
--- Note: All are supported by SQL Server 2000 to 2016 (excluding azure)
+## UNC Path Injections: Executable by the Public Fixed Server Role 
+
+All of the methods listed in this section are supported by SQL Server 2000 to 2016 (excluding Azure).
 
 -- XP_DIRTREE Extended Stored Procedure
 -- Fix: "revoke execute on xp_dirtree to public"
