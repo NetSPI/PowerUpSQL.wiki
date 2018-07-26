@@ -9,7 +9,8 @@ Note: PowerUpSQL is able to attack SQL Servers through direct connections.  It c
 Below are a few resources to get you started with PowerUpSQL!
 * [Overview](https://github.com/NetSPI/PowerUpSQL/wiki/Overview-of-PowerUpSQL)
 * [Setup](https://github.com/NetSPI/PowerUpSQL/wiki/Setting-Up-PowerUpSQL)
-* [Cheat Sheets](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
+* [PowerUpSQL Cheat Sheet](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
+* [UNC Injection Cheat Sheet](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
 
 ## Function Categories
 Below is a list of PowerUpSQL function categories. The categories are loosely mapped to common SQL Server attack workflows.  Each page contains a list of the associated functions that can be used during testing.  
