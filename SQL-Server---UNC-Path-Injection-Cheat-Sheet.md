@@ -4,7 +4,7 @@ This is a list of native SQL Server functions/commands that support UNC path [in
 
 **General Recommendations**
 
-REVOKE default permissions from the public role that allows the execution of stored procedures/functions that can be used to perform UNC path injection.  Also, ensure that the MS16-136 patch has been applied to prevent exploitation of UNC path injection in the BACKUP and RESTORE functions.  Please note that no patch is available for SQL Server 2008 and prior.
+REVOKE default permissions from the public role that allows the execution of stored procedures/functions that can be used to perform UNC path injection.  Do not provide SQL/Windows logins with execute permission on stored procedures/functions that can be used to perform UNC path injection unless it is required for a defined business purpose. Also, ensure that the MS16-136 patch has been applied to prevent exploitation of UNC path injection in the BACKUP and RESTORE functions.  Please note that no patch is available for SQL Server 2008 and prior.
 
 Note: This list is most likely not complete.
 
