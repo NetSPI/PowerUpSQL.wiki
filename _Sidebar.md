@@ -5,20 +5,6 @@
 * [PowerUpSQL Cheat Sheet](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
 * [UNC Injection Cheat Sheet](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server---UNC-Path-Injection-Cheat-Sheet)
 
-## Function Categories
-
-* [Discovery](https://github.com/NetSPI/PowerUpSQL/wiki/Discovery-Functions)
-* [Active Directory Recon](https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions)
-* [Audit](https://github.com/NetSPI/PowerUpSQL/wiki/Audit-Functions)
-* [Attack](https://github.com/NetSPI/PowerUpSQL/wiki/Primary-Attack-Functions)
-* [Password Recovery](https://github.com/NetSPI/PowerUpSQL/wiki/Password-Recovery-Functions)
-* [Persistence](https://github.com/NetSPI/PowerUpSQL/wiki/Persistence-Functions)
-* [Data Exfiltration](https://github.com/NetSPI/PowerUpSQL/wiki/Data-Exfiltration-Functions)
-* [Core](https://github.com/NetSPI/PowerUpSQL/wiki/Core-Functions)
-* [Common](https://github.com/NetSPI/PowerUpSQL/wiki/Common-Functions)
-* [Utility](https://github.com/NetSPI/PowerUpSQL/wiki/Utility-Functions)
-* [Third Party](https://github.com/NetSPI/PowerUpSQL/wiki/Third-Party-Functions)
-
 ## PowerUpSQL Talks
 * 2017 SEPT [DerbyCon7 Video](https://m.youtube.com/watch?v=A_KC6q1vEr0)
 * 2017 SEPT [DerbyCon7 Slides](https://www.slideshare.net/nullbind/beyond-xpcmdshell-owning-the-empire-through-sql-server)
@@ -59,3 +45,17 @@
 * [OS Admin to Sysadmin-Impersonation](https://vimeo.com/216061463)
 * [Find Sensitive Data](https://www.youtube.com/watch?v=EfQHaYu_OyU)
 * [Domain User to SQL Sysadmin - UNC Injection](https://youtu.be/Th3-lBc-J1I)
+
+## Function Categories
+
+* [Discovery](https://github.com/NetSPI/PowerUpSQL/wiki/Discovery-Functions)
+* [Active Directory Recon](https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions)
+* [Audit](https://github.com/NetSPI/PowerUpSQL/wiki/Audit-Functions)
+* [Attack](https://github.com/NetSPI/PowerUpSQL/wiki/Primary-Attack-Functions)
+* [Password Recovery](https://github.com/NetSPI/PowerUpSQL/wiki/Password-Recovery-Functions)
+* [Persistence](https://github.com/NetSPI/PowerUpSQL/wiki/Persistence-Functions)
+* [Data Exfiltration](https://github.com/NetSPI/PowerUpSQL/wiki/Data-Exfiltration-Functions)
+* [Core](https://github.com/NetSPI/PowerUpSQL/wiki/Core-Functions)
+* [Common](https://github.com/NetSPI/PowerUpSQL/wiki/Common-Functions)
+* [Utility](https://github.com/NetSPI/PowerUpSQL/wiki/Utility-Functions)
+* [Third Party](https://github.com/NetSPI/PowerUpSQL/wiki/Third-Party-Functions)
