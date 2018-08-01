@@ -35,6 +35,7 @@ Below is a list of PowerUpSQL blogs. Each blog is focused on performing a specif
 * [Get Sysadmin as Local Admin](https://blog.netspi.com/get-sql-server-sysadmin-privileges-local-admin-powerupsql/)
 * [Get Windows Auto Login Passwords via SQL Server](https://blog.netspi.com/get-windows-auto-login-passwords-via-sql-server-powerupsql/)
 * [Establishing Registry Persistence via SQL Server](https://blog.netspi.com/establishing-registry-persistence-via-sql-server-powerupsql/)
+* [Establishing Persistence via SQL Server Triggers](https://blog.netspi.com/maintaining-persistence-via-sql-server-part-2-triggers/)
 * [Crawling SQL Server Links](https://blog.netspi.com/sql-server-link-crawling-powerupsql/)
 * [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
 * [Attacking SQL Server CLR](https://blog.netspi.com/attacking-sql-server-clr-assemblies/)
