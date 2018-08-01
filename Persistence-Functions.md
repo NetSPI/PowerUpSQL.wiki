@@ -4,6 +4,7 @@ These functions are used for maintaining access to the SQL Server using various 
 |:-----------------------------|:-----------|:---------|
 |Get-SQLPersistRegRun|This function will use the xp_regwrite procedure to setup an executable to automatically run when users log in.  The specific registry key is HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run. | Yes |
 |Get-SQLPersistRegDebugger|This function uses xp_regwrite to configure a debugger for a provided executable (utilman.exe by default), which will run another provided executable (cmd.exe by default) when it’s called.  It is commonly used to create RDP backdoors.  The specific registry key is HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\[EXE].|Yes|
+|Get-SQLPersistTriggerDDL|This function can be used backdoor a Windows system using a SQL Server DDL event triggers. It supports executing arbitrary commands via xp_cmdshell, adding a local OS admin, or adding a SQL Server sysadmin.|Yes|
 
 **Roadmap:**
 	
