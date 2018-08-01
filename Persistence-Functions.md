@@ -11,8 +11,7 @@ These functions are used for maintaining access to the SQL Server using various 
 	Get-SQLPersistAssembly						  
 	Get-SQLPersistSp						
 	Get-SQLPersistSpStartup	- https://github.com/nullbind/Powershellery/blob/master/Stable-ish/MSSQL/Invoke-SqlServer-Persist-StartupSp.psm1					 
-	Get-SQLPersistTriggerDml					  
-	Get-SQLPersistTriggerDdl - https://github.com/nullbind/Powershellery/blob/master/Stable-ish/MSSQL/Invoke-SqlServer-Persist-TriggerDDL.psm1					  
+	Get-SQLPersistTriggerDml					  					  
 	Get-SQLPersistTriggerLogon - https://github.com/nullbind/Powershellery/blob/master/Stable-ish/MSSQL/Invoke-SqlServer-Persist-TriggerLogon.psm1					
 	Get-SQLPersistView							   
 	Get-SQLPersistInternalObject				
