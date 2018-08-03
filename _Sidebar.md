@@ -1,6 +1,7 @@
 ## Introduction
 
 * [Overview](https://github.com/NetSPI/PowerUpSQL/wiki/Overview-of-PowerUpSQL)
+* [Download](https://github.com/NetSPI/PowerUpSQL/)
 * [Setup](https://github.com/NetSPI/PowerUpSQL/wiki/Setting-Up-PowerUpSQL)
 * [PowerUpSQL Cheat Sheet](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
 * [UNC Injection Cheat Sheet](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server---UNC-Path-Injection-Cheat-Sheet)
