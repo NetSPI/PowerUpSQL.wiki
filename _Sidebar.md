@@ -3,11 +3,12 @@
 * [Overview](https://github.com/NetSPI/PowerUpSQL/wiki/Overview-of-PowerUpSQL)
 * [Download](https://github.com/NetSPI/PowerUpSQL/archive/master.zip)
 * [Setup](https://github.com/NetSPI/PowerUpSQL/wiki/Setting-Up-PowerUpSQL)
-* [Code Templates](https://github.com/NetSPI/PowerUpSQL/tree/master/templates)
-* [Cheat Sheet: PowerUpSQL](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
-* [Cheat Sheet: UNC Path Injection](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server---UNC-Path-Injection-Cheat-Sheet)
-* [Cheat Sheet: Connection Strings](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server-Connection-String-Cheats)
 
+## Cheat Sheets
+* [Code Templates](https://github.com/NetSPI/PowerUpSQL/tree/master/templates)
+* [PowerUpSQL Commands](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
+* [UNC Path Injection](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server---UNC-Path-Injection-Cheat-Sheet)
+* [Connection Strings](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server-Connection-String-Cheats)
 
 ## PowerUpSQL Talks
 * 2017 SEPT [DerbyCon7 Video](https://m.youtube.com/watch?v=A_KC6q1vEr0)
