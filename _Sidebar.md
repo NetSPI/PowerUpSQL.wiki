@@ -3,8 +3,8 @@
 * [Overview](https://github.com/NetSPI/PowerUpSQL/wiki/Overview-of-PowerUpSQL)
 * [Download](https://github.com/NetSPI/PowerUpSQL/)
 * [Setup](https://github.com/NetSPI/PowerUpSQL/wiki/Setting-Up-PowerUpSQL)
-* [Cheat Sheet - PowerUpSQL](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
-* [Cheat Sheet - UNC Path Injection](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server---UNC-Path-Injection-Cheat-Sheet)
+* [Cheat Sheet: PowerUpSQL](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
+* [Cheat Sheet: UNC Path Injection](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server---UNC-Path-Injection-Cheat-Sheet)
 * [Code Templates](https://github.com/NetSPI/PowerUpSQL/tree/master/templates)
 
 ## PowerUpSQL Talks
