@@ -3,6 +3,8 @@
 
 The PowerUpSQL module includes functions that support SQL Server discovery, auditing for common weak configurations, and privilege escalation on scale.  It is intended to be used during internal penetration tests and red team engagements. However, PowerUpSQL also includes many functions that could be used by administrators to quickly inventory the SQL Servers in their ADS domain.
 
+Important Note: PowerUpSQL is used for direct attacks against SQL Server.  Currently it does not support SQL Injection.  For information on attacking SQL Server through SQL injection check out the [NetSPI SQL Injection Wiki](https://sqlwiki.netspi.com/).
+
 **PowerUpSQL was designed with six objectives in mind:**
 * Easy Server Discovery: Discovery functions can be used to blindly identify local, domain, and non-domain SQL Server instances on scale.
 * Easy Server Auditing: The Invoke-SQLAudit function can be used to audit for common high impact vulnerabilities and weak configurations using the current login's privileges.  Also, Invoke-SQLDumpInfo can be used to quickly inventory databases, privileges, and other information.
