@@ -6,65 +6,65 @@ Below is a cheat sheet for creating SQL Server client connection strings and fin
 
 **Current Windows Account**
 
-Server=Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+`Server=Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
  
 **Provided Windows Account**
 
-Server=Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1;uid=Domain\Account;pwd=Password;"
+`Server=Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1;uid=Domain\Account;pwd=Password;"`
 
 **Provided SQL Login**
 
-Server=Server\Instance;Database=Master;Connection Timeout=1;User ID=Username;Password=Password;"
+`Server=Server\Instance;Database=Master;Connection Timeout=1;User ID=Username;Password=Password;"`
 
 ## Connection Type Options
 
 **TCP/IP**
 
-Server=TCP:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+`Server=TCP:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
 
 **Named Pipes**
 
 Connecting to instances by name, forcing a named pipes connection.
 
-Server=np:Server;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+`Server=np:Server;Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
 
-Server=np:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+`Server=np:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
 
-Default instance: Server=\\APPHOST\pipe\unit\app;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+Default instance: `Server=\\APPHOST\pipe\unit\app;Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
 
-Named instance: Server=\\APPHOST\pipe\MSSQL$SQLEXPRESS\SQL\query;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+Named instance: `Server=\\APPHOST\pipe\MSSQL$SQLEXPRESS\SQL\query;Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
 
 **VIA**
 
-Server=via:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+`Server=via:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
 
 **Shared Memory**
 
-Server=lpc:Servername\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+`Server=lpc:Servername\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
 
-Server=(local);Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+`Server=(local);Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
 
-Server=(.);Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+`Server=(.);Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
 
 **Dedicated Admin Connection**
 
-Server=DAC:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"
+`Server=DAC:Server\Instance;Database=Master;Integrated Security=SSPI;Connection Timeout=1"`
 
 ## Other Options
 
 **Spoof Application Client**
 
-Data Source=(local);Initial Catalog=AdventureWorks;Integrated Security=True;Application Name="My Application"
+`Data Source=(local);Initial Catalog=AdventureWorks;Integrated Security=True;Application Name="My Application"`
 
-Data Source=(local);Initial Catalog=AdventureWorks;Integrated Security=True;ApplicationName=".Net SqlClient Data Provider"
+`Data Source=(local);Initial Catalog=AdventureWorks;Integrated Security=True;ApplicationName=".Net SqlClient Data Provider"`
 
 Note: Determine app name in sql server: select APP_NAME() 
 
 **Set Encryption**
 
-Driver='ODBC Driver 11 for SQL Server';Server=ServerNameHere;Encrypt=YES;TrustServerCertificate=YES 
+`Driver='ODBC Driver 11 for SQL Server';Server=ServerNameHere;Encrypt=YES;TrustServerCertificate=YES `
 
-Data Source=(local);Initial Catalog=AdventureWorks;Integrated Security=True;Application Name="My Application";Encrypt=Yes
+`Data Source=(local);Initial Catalog=AdventureWorks;Integrated Security=True;Application Name="My Application";Encrypt=Yes`
 
 Encrypt Flag Notes:
 Data sent between client and server is encrypted using SSL. The name (or IP address) in a Subject Common Name (CN) or 
@@ -77,7 +77,7 @@ https://msdn.microsoft.com/en-us/library/system.data.sqlclient.sqlconnection.pac
 
 Note: This could potentially be used to obfuscate malicious payloads from network IDS going over unencrypted connections.
 
-"Data Source=(local);Initial Catalog=AdventureWorks;Integrated Security=SSPI;Packet Size=512"
+`"Data Source=(local);Initial Catalog=AdventureWorks;Integrated Security=SSPI;Packet Size=512"`
 
 # FINDING CONNECTION STRINGS
 
@@ -87,25 +87,25 @@ https://technet.microsoft.com/en-us/library/hh771015.aspx
 
 https://technet.microsoft.com/en-us/library/hh771014.aspx
 
-Get all install ODBC drivers
+`Get all install ODBC drivers`
 
-Get-OdbcDriver
+`Get-OdbcDriver`
 
-Get all install ODBC drivers for SQL Server that are 64 bit
+`Get all install ODBC drivers for SQL Server that are 64 bit`
 
-Get-OdbcDriver -Name "SQL Server*" -Platform "64-bit"
+`Get-OdbcDriver -Name "SQL Server*" -Platform "64-bit"`
 
-Get all ODBC User DSNs for specified driver
+`Get all ODBC User DSNs for specified driver`
 
-$DsnArray = Get-OdbcDsn -DriverName "SQL Server*"
+`$DsnArray = Get-OdbcDsn -DriverName "SQL Server*"`
 
-Get ODBC System DSNs by name
+**Get ODBC System DSNs by name**
 
-Get-OdbcDsn -Name "MyPayroll" -DsnType "System" -Platform "32-bit"
+`Get-OdbcDsn -Name "MyPayroll" -DsnType "System" -Platform "32-bit"`
 
-Get ODBC DSNs with names that contain a string
+`Get ODBC DSNs with names that contain a string`
 
-Get-OdbcDsn -Name "*Payroll*"
+`Get-OdbcDsn -Name "*Payroll*"`
 
 ## Universal Data Link (UDL) Files
 
@@ -113,15 +113,15 @@ https://msdn.microsoft.com/en-us/library/e38h511e(v=vs.71).aspx
 
 .UDL files often contain connection strings in a format similar to:
 
-[oledb]
-; Everything after this line is an OLE DB initstring
-Provider=SQLOLEDB.1;Persist Security Info=False;Data Source=servername;Initial Catalog=Northwind;Integrated Security=SSPI
+`[oledb]`
+`; Everything after this line is an OLE DB initstring`
+`Provider=SQLOLEDB.1;Persist Security Info=False;Data Source=servername;Initial Catalog=Northwind;Integrated Security=SSPI`
 
-Finding UDL files
-c:
-cd \
-dir /s /b *.udl
-Get-ChildItem -Path C:\ -Filter *.udl -Recurse | select fullname
+**Finding UDL files**
+`c:`
+`cd \`
+`dir /s /b *.udl`
+`Get-ChildItem -Path C:\ -Filter *.udl -Recurse | select fullname`
 
 ## ApplicationHost.config Files
 
