@@ -2,7 +2,7 @@
 
     `Install-Module -Name PowerUpSQL`
 
-* **Option 2:** Download the project and import it.  This does not require administrative privileges and will only be imported into the current session.  However, it may be blocked by restrictive execution policies.
+* **Option 2:** [Download](https://github.com/NetSPI/PowerUpSQL) the project and import it.  This does not require administrative privileges and will only be imported into the current session.  However, it may be blocked by restrictive execution policies.
 
     `Import-Module PowerUpSQL.psd1`
 * **Option 3:** Load it into a session via a download cradle.  This does not require administrative privileges and will only be imported into the current session.  It should not be blocked by executions policies.
