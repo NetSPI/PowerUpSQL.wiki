@@ -5,6 +5,7 @@
 * [Setup](https://github.com/NetSPI/PowerUpSQL/wiki/Setting-Up-PowerUpSQL)
 * [Cheat Sheet: PowerUpSQL](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
 * [Cheat Sheet: UNC Path Injection](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server---UNC-Path-Injection-Cheat-Sheet)
+* [Cheat Sheet: Connection Strings](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server-Connection-String-Cheats)
 * [Code Templates](https://github.com/NetSPI/PowerUpSQL/tree/master/templates)
 
 ## PowerUpSQL Talks
