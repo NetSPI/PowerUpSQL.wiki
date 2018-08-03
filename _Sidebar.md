@@ -10,18 +10,6 @@
 * [Connection Strings](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server-Connection-String-Cheat-Sheet)
 * [Code Templates](https://github.com/NetSPI/PowerUpSQL/tree/master/templates)
 
-## PowerUpSQL Talks
-* 2017 SEPT [DerbyCon7 Video](https://m.youtube.com/watch?v=A_KC6q1vEr0)
-* 2017 SEPT [DerbyCon7 Slides](https://www.slideshare.net/nullbind/beyond-xpcmdshell-owning-the-empire-through-sql-server)
-* 2017 May [Secure360 Slides](https://www.slideshare.net/nullbind/2017-secure360-hacking-sql-server-on-scale-with-powershell)
-* 2017 May [THOTCON Slides](https://www.slideshare.net/nullbind/2017-thotcon-hacking-sql-servers-on-scale-with-powershell)
-* 2016 OCT [Arcticcon Slides](http://www.slideshare.net/nullbind/2016-arcticcon-hacking-sql-server-on-scale-with-powershell-v2)
-* 2016 OCT [PASS Webinar Video](https://youtu.be/npoORzfP7rw)
-* 2016 SEPT [DerbyCon6 Slides](http://www.slideshare.net/nullbind/derbycon2016-hacking-sql-server-on-scale-with-powershell)
-* 2016 SEPT [DerbyCon6 Video](https://www.youtube.com/watch?v=xLbPztByc8M)
-* 2015 APR [OWASP Slides](https://www.slideshare.net/nullbind/10-deadly-sins-of-sql-server-configuration-final)
-* 2015 APR [OWASP Video](https://www.youtube.com/watch?v=jax4dE1UgB4)
-
 ## PowerUpSQL Blogs
 
 * [Introduction to PowerUpSQL](https://blog.netspi.com/powerupsql-powershell-toolkit-attacking-sql-server/)
@@ -39,6 +27,18 @@
 * [Bypassing SQL Server Logon Trigger Restrictions](https://blog.netspi.com/bypass-sql-logon-triggers/)
 * [SQL Server as a C2](https://blog.netspi.com/databases-and-clouds-sql-server-as-a-c2/)
 * [Dumping Active Directory Information with SQL Server](https://blog.netspi.com/dumping-active-directory-domain-info-with-powerupsql/)
+
+## PowerUpSQL Talks
+* 2017 SEPT [DerbyCon7 Video](https://m.youtube.com/watch?v=A_KC6q1vEr0)
+* 2017 SEPT [DerbyCon7 Slides](https://www.slideshare.net/nullbind/beyond-xpcmdshell-owning-the-empire-through-sql-server)
+* 2017 May [Secure360 Slides](https://www.slideshare.net/nullbind/2017-secure360-hacking-sql-server-on-scale-with-powershell)
+* 2017 May [THOTCON Slides](https://www.slideshare.net/nullbind/2017-thotcon-hacking-sql-servers-on-scale-with-powershell)
+* 2016 OCT [Arcticcon Slides](http://www.slideshare.net/nullbind/2016-arcticcon-hacking-sql-server-on-scale-with-powershell-v2)
+* 2016 OCT [PASS Webinar Video](https://youtu.be/npoORzfP7rw)
+* 2016 SEPT [DerbyCon6 Slides](http://www.slideshare.net/nullbind/derbycon2016-hacking-sql-server-on-scale-with-powershell)
+* 2016 SEPT [DerbyCon6 Video](https://www.youtube.com/watch?v=xLbPztByc8M)
+* 2015 APR [OWASP Slides](https://www.slideshare.net/nullbind/10-deadly-sins-of-sql-server-configuration-final)
+* 2015 APR [OWASP Video](https://www.youtube.com/watch?v=jax4dE1UgB4)
 
 ## PowerUpSQL Videos
 
