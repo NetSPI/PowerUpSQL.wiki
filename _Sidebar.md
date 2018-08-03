@@ -1,7 +1,7 @@
 ## Introduction
 
 * [Overview](https://github.com/NetSPI/PowerUpSQL/wiki/Overview-of-PowerUpSQL)
-* [Download](https://github.com/NetSPI/PowerUpSQL/)
+* [Download](https://github.com/NetSPI/PowerUpSQL/archive/master.zip)
 * [Setup](https://github.com/NetSPI/PowerUpSQL/wiki/Setting-Up-PowerUpSQL)
 * [Code Templates](https://github.com/NetSPI/PowerUpSQL/tree/master/templates)
 * [Cheat Sheet: PowerUpSQL](https://github.com/NetSPI/PowerUpSQL/wiki/PowerUpSQL-Cheat-Sheet)
