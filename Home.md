@@ -1,4 +1,9 @@
 ![PowerUpSQLLogo](https://github.com/NetSPI/PowerUpSQL/blob/master/images/PowerUpsQL-2018-M.png) 
+
+## PoewrUpSQL will be at the Black Hat USA 2018 Arsenal on Aug 09 @ 10:00
+* [If you're at  Black Hat come check it out!](https://www.blackhat.com/us-18/arsenal.html#powerupsql-a-powershell-toolkit-for-attacking-sql-serversin-enterprise-environments) 
+* [T-shirts](https://raw.githubusercontent.com/NetSPI/PowerUpSQL/master/images/blackhat2018_PowerUpSQL_shirt.jpg) and [Stickers](https://raw.githubusercontent.com/NetSPI/PowerUpSQL/master/images/blackhat2018_PowerUpSQL_stickers.jpg) will be available as supplies last.
+
 ### PowerUpSQL: A PowerShell Toolkit for Attacking SQL Server
 
 The PowerUpSQL module includes functions that support SQL Server discovery, auditing for common weak configurations, and privilege escalation on scale.  It is intended to be used during internal penetration tests and red team engagements. However, PowerUpSQL also includes many functions that could be used by administrators to quickly inventory the SQL Servers in their ADS domain.
