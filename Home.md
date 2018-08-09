@@ -1,6 +1,6 @@
 ![PowerUpSQLLogo](https://github.com/NetSPI/PowerUpSQL/blob/master/images/PowerUpsQL-2018-M.png) 
 
-## PoewrUpSQL will be at the Black Hat USA 2018 Arsenal on Aug 09 @ 10:00
+## PowerUpSQL will be at the Black Hat USA 2018 Arsenal on Aug 09 @ 10:00
 * [If you're at  Black Hat come check it out!](https://www.blackhat.com/us-18/arsenal.html#powerupsql-a-powershell-toolkit-for-attacking-sql-serversin-enterprise-environments) 
 * [T-shirts](https://raw.githubusercontent.com/NetSPI/PowerUpSQL/master/images/blackhat2018_PowerUpSQL_shirt.jpg) and [Stickers](https://raw.githubusercontent.com/NetSPI/PowerUpSQL/master/images/blackhat2018_PowerUpSQL_stickers.jpg) will be available as supplies last.
 
