@@ -29,8 +29,8 @@
 * [Dumping Active Directory Information with SQL Server](https://blog.netspi.com/dumping-active-directory-domain-info-with-powerupsql/)
 
 ## PowerUpSQL Talks
-* 2018 Aug  [BlackHat Arsenal Video](https://youtu.be/UX_tBJQtqW0)
-* 2018 Aug  [BlackHat Arsenal Slides](https://bit.ly/2OxbGYy)
+* 2018 Aug  [BH Arsenal Video](https://youtu.be/UX_tBJQtqW0)
+* 2018 Aug  [BH Arsenal Slides](https://bit.ly/2OxbGYy)
 * 2017 SEPT [DerbyCon7 Video](https://m.youtube.com/watch?v=A_KC6q1vEr0)
 * 2017 SEPT [DerbyCon7 Slides](https://www.slideshare.net/nullbind/beyond-xpcmdshell-owning-the-empire-through-sql-server)
 * 2017 May [Secure360 Slides](https://www.slideshare.net/nullbind/2017-secure360-hacking-sql-server-on-scale-with-powershell)
