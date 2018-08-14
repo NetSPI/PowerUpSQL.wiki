@@ -46,7 +46,7 @@ Below is a list of some of the most common PowerUpSQL functions used during pent
 |Crawl database links and execute query|`Get-SqlServerLinkCrawl -Verbose -Instance SQLSERVER1\Instance1 -Query "select name from master..sysdatabases"` <br> Blog: https://blog.netspi.com/sql-server-link-crawling-powerupsql/
 |Crawl database links and execute OS command|`Get-SQLCrawl -instance "SQLSERVER1\Instance1" -Query "exec master..xp_cmdshell 'whoami'"`
 |Dump contents of Agent jobs. Often contain passwords. Verbose output includes job summary data.|`$Results = Get-SQLAgentJob -Verbose -Instance Server1\Instance1 -Username sa -Password 'P@ssword!' ` <br>or<br>`$Results = Get-SQLInstanceDomain -Verbose \| Get-SQLAgentJob -Verbose -Username sa -Password 'P@ssword!'`<br>`$Results \| Out-GridView`
-|Enumerate all SQL Logins as least privilege user and test username as password.|Run against single server <br> `Invoke-SQLAuditWeakPw -Verbose -Instance SQLServer1\Instance1` <br> Run against domain SQL Servers <br> `$WeakPasswords = Get-SQLInstanceDomain -Verbose \| Invoke-SQLAuditWeakPw -Verbose` <br> `$WeakPasswords`
+|Enumerate all SQL Logins as least privilege user and test username as password.|Run against single server <br> `Invoke-SQLAuditWeakLoginPw -Verbose -Instance SQLServer1\Instance1` <br> Run against domain SQL Servers <br> `$WeakPasswords = Get-SQLInstanceDomain -Verbose \| Invoke-SQLAuditWeakLoginPw -Verbose` <br> `$WeakPasswords`
 
 ## SQL Server Data Targeting Cheats
 |Description|Command|
