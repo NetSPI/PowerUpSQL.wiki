@@ -52,7 +52,7 @@ Below is a list of some of the most common PowerUpSQL functions used during pent
 |Description|Command|
 |:--------------------------------|:-----------|
 |Dump an inventory of common objects to csv in the current directory.|`Invoke-SQLDumpInfo -Verbose -Instance server1\instance1`
-|Execute arbitrary query|`$Targets \| Get-SQLQuery -Verbose Query "Select @@version"`
+|Execute arbitrary query|`$Targets \| Get-SQLQuery -Verbose -Query "Select @@version"`
 |Grab basic server information | `$Targets \| Get-SQLServerInfoThreaded -Threads 10 -Verbose`
 |Grab list of non-default databases | `$Targets \| Get-SQLDatabaseThreaded –Verbose –Threads 10 -NoDefaults`
 |Dump common information from server to files|`Invoke-SQLDumpInfo -Verbose -Instance SQLSERVER1\Instance1 -csv`
