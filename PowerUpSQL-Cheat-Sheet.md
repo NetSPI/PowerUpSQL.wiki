@@ -66,3 +66,7 @@ Below is a list of some of the most common PowerUpSQL functions used during pent
 |Create a SQL command that can be used to import an existing (or backdoored) CLR assembly.|`Create-SQLFileCLRDll -Verbose -SourceDllPath c:\temp\evil.dll` <br> Blog: https://blog.netspi.com/attacking-sql-server-clr-assemblies/
 |Create a DLL and SQL command that can be used to import a CLR assembly to execute OS commands.| `Create-SQLFileCLRDll -Verbose -ProcedureName runcmd -OutDir c:\temp -OutFile evil`
 |Get a list of Shared SQL Server service accounts| `Get-SQLInstanceDomain -Verbose  \| Select-Object DomainAccount, ComputerName -Unique \| Group-Object DomainAccount \| Sort-Object Count -Descending` <br><br> Note: Any count greater than 1 indicates a domain account used on multiple systems that could potentially be used for SMB Relay attacks.`
+
+## Active Directory Recon
+
+There are too many functions to list here, please visit [https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions](https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions)
