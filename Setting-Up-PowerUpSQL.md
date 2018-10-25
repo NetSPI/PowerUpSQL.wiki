@@ -20,3 +20,7 @@
 ### Getting Command Help
 * To list functions from the module, type: `Get-Command -Module PowerUpSQL`
 * To list help for a function, type: `Get-Help FunctionName`
+
+### Bypassing the Execute Policy
+Below is a link to a blog that covers a few ways to bypass the PowerShell Execution Policy if you are running into issues.
+https://blog.netspi.com/15-ways-to-bypass-the-powershell-execution-policy/
