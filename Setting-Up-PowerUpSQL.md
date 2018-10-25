@@ -22,5 +22,5 @@
 * To list help for a function, type: `Get-Help FunctionName`
 
 ### Bypassing the Execute Policy
-Below is a link to a blog that covers a few ways to bypass the PowerShell Execution Policy if you are running into issues.
+Below is a link to a blog that covers a few ways to bypass the PowerShell Execution Policy if you are running into issues.<br>
 https://blog.netspi.com/15-ways-to-bypass-the-powershell-execution-policy/
