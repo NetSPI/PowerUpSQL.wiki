@@ -185,6 +185,9 @@ Common Commands:
 
    `C:\Windows\Microsoft\.NETFrameworkv\2.0.50727\aspnet_regiis.exe -pdf "connectionStrings" c:\MyTestSite`
 
+## .bacpac Files
+https://blogs.msdn.microsoft.com/azuresqldbsupport/2017/08/16/editing-a-bacpac-file/
+
 **Finding Connection Strings in .bacpac Files**
 
 One of the SQL Server backup file formats used with Azure is **.bapac**.  Traditionally, .bacpac files are viewed through SQL Server Management Studio.  However, they can also be read like a standard .zip file if the extension is changed to .zip.  They often contain cleartext SQL Server credentials in the model.xml file. :)
