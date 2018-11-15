@@ -179,12 +179,28 @@ Common Commands:
 
    `%windir%\system32\inetsrv\appcmd list vdir`
 
-   `dir /s /b v | find /I "web.config"`
+   `dir /s /b | find /I "web.config"`
 
 **Decrypted Web.config with aspnet_regiis.exe**
 
    `C:\Windows\Microsoft\.NETFrameworkv\2.0.50727\aspnet_regiis.exe -pdf "connectionStrings" c:\MyTestSite`
- 
+
+**Finding Connection Strings in Azure .bacpac Files**
+
+One of the SQL Server backup file formats used with Azure is **.bapac**.  Traditionally, .bacpac files are viewed through SQL Server Management Studio.  However, they can also be read like a standard .zip file if the extension is changed to .zip.  They often contain cleartext SQL Server credentials in the model.xml file. :)
+
+`dir /s /b *.bacpac`
+
+`copy file.bacpac file.zip`
+
+`powershell -c 'Expand-Archive -Path c:\temp\file.zip -DestinationPath c:\temp'`
+
+`type c:\temp\file.txt | findstr "sqluser"`
+
+`type c:\temp\file.txt | findstr "password"`
+
+`type c:\temp\file.txt | findstr "authenticationtype"`
+
 # Online References
 * https://msdn.microsoft.com/en-us/library/ms130822.aspx
 * https://msdn.microsoft.com/en-us/library/ms188642.aspx
@@ -198,3 +214,4 @@ Common Commands:
 * https://msdn.microsoft.com/en-us/library/system.data.sqlclient.sqlconnectionstringbuilder(v=vs.110).aspx
 * https://msdn.microsoft.com/en-us/library/system.data.sqlclient.sqlconnectionstringbuilder.applicationname(v=vs.110).aspx
 * https://www.connectionstrings.com/sql-server/
+* https://blogs.msdn.microsoft.com/azuresqldbsupport/2017/08/16/editing-a-bacpac-file/
