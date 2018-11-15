@@ -195,11 +195,11 @@ One of the SQL Server backup file formats used with Azure is **.bapac**.  Tradit
 
 `powershell -c 'Expand-Archive -Path c:\temp\file.zip -DestinationPath c:\temp'`
 
-`type c:\temp\file.txt | findstr "sqluser"`
+`type c:\temp\model.xml | findstr "sqluser"`
 
-`type c:\temp\file.txt | findstr "password"`
+`type c:\temp\model.xml| findstr "password"`
 
-`type c:\temp\file.txt | findstr "authenticationtype"`
+`type c:\temp\model.xml | findstr "authenticationtype"`
 
 # Online References
 * https://msdn.microsoft.com/en-us/library/ms130822.aspx
