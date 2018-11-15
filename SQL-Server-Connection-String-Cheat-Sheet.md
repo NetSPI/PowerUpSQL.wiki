@@ -218,3 +218,4 @@ One of the SQL Server backup file formats used with Azure is **.bapac**.  Tradit
 * https://msdn.microsoft.com/en-us/library/system.data.sqlclient.sqlconnectionstringbuilder.applicationname(v=vs.110).aspx
 * https://www.connectionstrings.com/sql-server/
 * https://blogs.msdn.microsoft.com/azuresqldbsupport/2017/08/16/editing-a-bacpac-file/
+* https://azure.microsoft.com/en-us/blog/windows-azure-web-sites-how-application-strings-and-connection-strings-work/
