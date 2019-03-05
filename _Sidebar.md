@@ -45,7 +45,7 @@
 ## PowerUpSQL Videos
 
 * [Discover SQL Server Instances](https://www.youtube.com/watch?v=HFYdGgOb32o)
-* [Unauthenticated to SQL Login - Default Passwords](https:/youtu.be/qC1wChNFEWo)
+* [Unauthenticated to SQL Login - Default Passwords](https://www.youtube.com/watch?v=qC1wChNFEWo)
 * [Domain User to SQL Sysadmin - UNC Injection](https://youtu.be/Th3-lBc-J1I)
 * [SQL Login to Sysadmin-Auto](https://www.youtube.com/watch?v=gPbxLqSdiuk)
 * [SQL Login to Sysadmin-LoginEnum+PwGuess](https://vimeo.com/216061453)
