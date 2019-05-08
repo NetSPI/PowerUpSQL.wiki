@@ -21,6 +21,7 @@
 * [Get Windows Auto Login Passwords via SQL Server](https://blog.netspi.com/get-windows-auto-login-passwords-via-sql-server-powerupsql/)
 * [Establishing Registry Persistence via SQL Server](https://blog.netspi.com/establishing-registry-persistence-via-sql-server-powerupsql/)
 * [Establishing Persistence via SQL Server Triggers](https://blog.netspi.com/maintaining-persistence-via-sql-server-part-2-triggers/)
+* [Establishing Persistence via SQL Server Startup Procedures](https://blog.netspi.com/sql-server-persistence-part-1-startup-stored-procedures/)
 * [Crawling SQL Server Links](https://blog.netspi.com/sql-server-link-crawling-powerupsql/)
 * [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
 * [Attacking SQL Server CLR](https://blog.netspi.com/attacking-sql-server-clr-assemblies/)
