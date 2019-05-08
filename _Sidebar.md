@@ -23,11 +23,15 @@
 * [Establishing Persistence via SQL Server Triggers](https://blog.netspi.com/maintaining-persistence-via-sql-server-part-2-triggers/)
 * [Establishing Persistence via SQL Server Startup Procedures](https://blog.netspi.com/sql-server-persistence-part-1-startup-stored-procedures/)
 * [Crawling SQL Server Links](https://blog.netspi.com/sql-server-link-crawling-powerupsql/)
-* [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
 * [Attacking SQL Server CLR](https://blog.netspi.com/attacking-sql-server-clr-assemblies/)
 * [Bypassing SQL Server Logon Trigger Restrictions](https://blog.netspi.com/bypass-sql-logon-triggers/)
 * [SQL Server as a C2](https://blog.netspi.com/databases-and-clouds-sql-server-as-a-c2/)
 * [Dumping Active Directory Information with SQL Server](https://blog.netspi.com/dumping-active-directory-domain-info-with-powerupsql/)
+* [Attacking Stored Procedures via SQLi](https://blog.netspi.com/hacking-sql-server-stored-procedures-part-3-sqli-and-user-impersonation/)
+* [Attacking Insecure Impersonation Configurations](https://blog.netspi.com/hacking-sql-server-stored-procedures-part-2-user-impersonation/)
+* [Attacking Trustworthy Databases](https://blog.netspi.com/hacking-sql-server-stored-procedures-part-1-untrustworthy-databases/)
+* [Enumerating Logins and Domain Accounts via SQL Server](https://blog.netspi.com/hacking-sql-server-procedures-part-4-enumerating-domain-accounts/)
+* [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
 
 ## PowerUpSQL Talks
 * 2018 Aug  [BH Arsenal Video](https://youtu.be/UX_tBJQtqW0)
