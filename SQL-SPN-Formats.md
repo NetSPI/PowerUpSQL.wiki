@@ -25,7 +25,6 @@ However, all formats are supported and may be used by vendors.
 * setspn -s MSSQLSvc/server.domain.com DOMAIN\SQLServiceAccount
 * setspn -s MSSQLSvc/server.domain.com:1433 DOMAIN\SQLServiceAccount
 * setspn -s MSSQLSvc/server.domain.com:InstanceName DOMAIN\SQLServiceAccount
-<br><br>
 
 ### References
 * https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/register-a-service-principal-name-for-kerberos-connections?view=sql-server-2017
