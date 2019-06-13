@@ -1,9 +1,10 @@
 This page provides a list of the common SPN formats associated with SQL Server.
 
 ## SQL Server Service Principal Name Notes
-Examples of Common SPN Formats for 2005 and prior:
+
+### Examples of Common SPN Formats for 2005 and prior:
+Note: Many products will create both SPN records for a single instance.
 <br>
-* Note: Many products will create both SPN records for a single instance.
 * Default / named instance:  MSSQLSvc/server:1433
 * Default / named instance:  MSSQLSvc/server.domain.com:1433
 
@@ -19,12 +20,14 @@ However, all formats are supported and may be used by vendors.
 * Optional format: MSSQLSvc/server.domain.com:1433
 
 ### Example of Commands to Create SPN Entries:
-* setspn -s MSSQLSvc/server DOMAIN\SQLServiceAccount
-* setspn -s MSSQLSvc/server:1433 DOMAIN\SQLServiceAccount
-* setspn -s MSSQLSvc/server:InstanceName DOMAIN\SQLServiceAccount
-* setspn -s MSSQLSvc/server.domain.com DOMAIN\SQLServiceAccount
-* setspn -s MSSQLSvc/server.domain.com:1433 DOMAIN\SQLServiceAccount
-* setspn -s MSSQLSvc/server.domain.com:InstanceName DOMAIN\SQLServiceAccount
+<pre>
+setspn -s MSSQLSvc/server DOMAIN\SQLServiceAccount
+setspn -s MSSQLSvc/server:1433 DOMAIN\SQLServiceAccount
+setspn -s MSSQLSvc/server:InstanceName DOMAIN\SQLServiceAccount
+setspn -s MSSQLSvc/server.domain.com DOMAIN\SQLServiceAccount
+setspn -s MSSQLSvc/server.domain.com:1433 DOMAIN\SQLServiceAccount
+setspn -s MSSQLSvc/server.domain.com:InstanceName DOMAIN\SQLServiceAccount
+</pre>
 
 ### References
 * https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/register-a-service-principal-name-for-kerberos-connections?view=sql-server-2017
