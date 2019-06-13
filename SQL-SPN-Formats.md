@@ -1,3 +1,5 @@
+This page provides a list of the common SPN formats associated with SQL Server.
+
 ## SQL Server Service Principal Name Notes
 Examples of Common SPN Formats for 2005 and prior:
 <br>
