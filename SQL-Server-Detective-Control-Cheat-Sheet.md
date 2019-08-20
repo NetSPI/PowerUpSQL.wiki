@@ -1,12 +1,18 @@
 Below is a cheat sheet that can be used for configuring SQL Server audit policies to log and detect potentially malicious behavior.  It also includes some TSQL cheats for viewing the current audit policies so they can be avoided during red team and penetration test engagements.
 
-## SQL Server Detective Control Primary
+[SQL Server Detective Control Primary](#1)<br>
+[Configuring SQL Server Audit Policies and Specifications](#2)<br>
+[Detecting High Risk Behavior via Basic Event Log Analysis](#3)<br>
+[Listing Audit Policies and Specifications](#4)<br>
+[Listing Audit Policies and Specifications](#5)<br>
+
+## SQL Server Detective Control Primary<a name="1"></a>
 SQL Server supports audit policies that can monitor server level configuration changes and query execution.  All of which can be logged directly to the Windows Application log. Below are some links that provide a little more background.  Feel free to read ahead if you just want TSQL queries. :)
 * [SQL Server Audit Policy](https://docs.microsoft.com/en-us/sql/t-sql/statements/create-server-audit-transact-sql?view=sql-server-2017)
 * [SQL Server Audit Policy - Server Audit Specifications (DDL)](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/create-a-server-audit-and-server-audit-specification?view=sql-server-2017)
 * [SQL Server Audit Policy - Database Audit Specifications (DML)](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/create-a-server-audit-and-database-audit-specification?view=sql-server-2017)
 
-## Configuring SQL Server Audit Policies and Specifications
+## Configuring SQL Server Audit Policies and Specifications<a name="2"></a>
 This TSQL script can be used to configure SQL Server to log events commonly associated with operating system command execution to the Windows Application log.  It requires sysadmin privileges to run successfully.
 
 **Create an Audit Policy**
@@ -67,7 +73,7 @@ ADD (EXECUTE ON OBJECT::[dbo].[Sp_oacreate] BY [dbo])			-- Audit OLE Automation 
 WITH (STATE = ON)
 </pre>
 
-## Detecting High Risk Behavior via Basic Event Log Analysis
+## Detecting High Risk Behavior via Basic Event Log Analysis<a name="3"></a>
 The event IDs listed below can be filtered for specific keywords to help identify potential malicious behavior in SQL Server. White noise will vary depending on how the SQL Server is typically used, but this should at least offer a starting point. 
 
 **Windows Application Log**
@@ -97,7 +103,7 @@ Description: This event applies to the SQL Server Agent and database level chang
 * "sp_addextendedproc" Watch for any usage.
 * "sp_add_trusted_assembly" Watch for unauthorized usage.
 
-## Listing Audit Policies and Specifications
+## Listing Audit Policies and Specifications<a name="4"></a>
 
 **Listing Audits**
 
@@ -150,7 +156,7 @@ JOIN sys.database_audit_specification_details AS d
 ON s.database_specification_id = d.database_specification_id 
 </pre>
 
-## Bypassing Audit Policies
+## Bypassing Audit Policies<a name="5"></a>
 
 There are primarily three approaches for bypassing SQL Server audit controls:
 * **Remove** them.  This requires sysadmin privileges, can trigger additional alerts, and is not recommended.
