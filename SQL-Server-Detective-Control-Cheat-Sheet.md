@@ -1,6 +1,7 @@
 Below is a cheat sheet for configuring useful SQL Server detective controls as a defender, and detecting/bypassing those controls as an attacker.  
 
 ## SQL Server Detective Control Primary
+SQL Server supports audit policies that can monitor server level configuration changes and query execution.  All of which can be logged directly to the Windows Application log. Below are some links that provide a little more background.  Feel free to read ahead if you just want TSQL queries. :)
 * [SQL Server Audit Policy](https://docs.microsoft.com/en-us/sql/t-sql/statements/create-server-audit-transact-sql?view=sql-server-2017)
 * [SQL Server Audit Policy - Server Audit Specifications (DDL)](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/create-a-server-audit-and-server-audit-specification?view=sql-server-2017)
 * [SQL Server Audit Policy - Database Audit Specifications (DML)](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/create-a-server-audit-and-database-audit-specification?view=sql-server-2017)
@@ -65,8 +66,9 @@ There are primarily three approaches for bypassing SQL Server audit controls:
 * **Disable** them.  This requires sysadmin privileges, can trigger additional alerts, and is not recommended.
 * **Avoid** them. Simply choose to accomplish your objectives using functionality in SQL Server that isn't being monitored.
 
+**Remove Example**
 <pre>
--- Remove Audit_Server_Configuration_Changes
+-- Remove Audit_Server_Configuration_Changes server specification
 use master
 ALTER SERVER AUDIT SPECIFICATION [Audit_Server_Configuration_Changes]
 WITH (STATE = OFF)
@@ -74,7 +76,7 @@ DROP SERVER AUDIT SPECIFICATION [Audit_Server_Configuration_Changes]
 </pre>
 
 <pre>
--- Remove Audit_OSCMDEXEC
+-- Remove Audit_OSCMDEXEC database specification
 USE master
 ALTER DATABASE AUDIT SPECIFICATION [Audit_OSCMDEXEC]
 WITH (STATE = OFF)
@@ -82,7 +84,7 @@ DROP DATABASE AUDIT SPECIFICATION [Audit_OSCMDEXEC]
 </pre>
 
 <pre>
--- Remove Audit_Agent_Jobs
+-- Remove Audit_Agent_Jobs database specification
 USE msdb
 ALTER DATABASE AUDIT SPECIFICATION [Audit_Agent_Jobs]
 WITH (STATE = OFF)
@@ -90,15 +92,43 @@ DROP DATABASE AUDIT SPECIFICATION [Audit_Agent_Jobs]
 </pre>
 
 <pre>
--- Remove DerbyconAudit audit
-ALTER SERVER AUDIT DerbyconAudit
+-- Remove TestAudit audit policy
+ALTER SERVER AUDIT TestAudit
 WITH (STATE = OFF)
-DROP SERVER AUDIT DerbyconAudit
+DROP SERVER AUDIT TestAudit
+</pre>
+
+**Disable Example**
+<pre>
+-- Remove Audit_Server_Configuration_Changes server specification
+use master
+ALTER SERVER AUDIT SPECIFICATION [Audit_Server_Configuration_Changes]
+WITH (STATE = OFF)
+</pre>
+
+<pre>
+-- Remove Audit_OSCMDEXEC database specification
+USE master
+ALTER DATABASE AUDIT SPECIFICATION [Audit_OSCMDEXEC]
+WITH (STATE = OFF)
+</pre>
+
+<pre>
+-- Remove Audit_Agent_Jobs database specification
+USE msdb
+ALTER DATABASE AUDIT SPECIFICATION [Audit_Agent_Jobs]
+WITH (STATE = OFF)
+</pre>
+
+<pre>
+-- Remove TestAudit audit policy
+ALTER SERVER AUDIT TestAudit
+WITH (STATE = OFF)
 </pre>
 
 ## Configuring SQL Server Audit Policies and Specifications
 This TSQL script can be used to configure SQL Server to log events commonly associated with operating system command execution to the Windows Application log.  It requires sysadmin privileges to run successfully.
-
+**Removal Example**
 **Create an Audit Policy**
 
 This will create an audit policy that the server and database specifications can be linked to.
