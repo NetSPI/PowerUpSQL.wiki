@@ -4,7 +4,7 @@ Below is a cheat sheet that can be used for configuring SQL Server audit policie
 [Configuring SQL Server Audit Policies and Specifications](#2)<br>
 [Detecting High Risk Behavior via Basic Event Log Analysis](#3)<br>
 [Listing Audit Policies and Specifications](#4)<br>
-[Listing Audit Policies and Specifications](#5)<br>
+[Bypassing Audit Policies](#5)<br>
 
 ## SQL Server Detective Control Primary<a name="1"></a>
 SQL Server supports audit policies that can monitor server level configuration changes and query execution.  All of which can be logged directly to the Windows Application log. Below are some links that provide a little more background.  Feel free to read ahead if you just want TSQL queries. :)
