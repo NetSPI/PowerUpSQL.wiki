@@ -10,7 +10,7 @@
 * [UNC Path Injection](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server---UNC-Path-Injection-Cheat-Sheet)
 * [Connection Strings](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server-Connection-String-Cheat-Sheet)
 * [SQL SPN Formats](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server-Service-Principal-Name-Formats)
-* [Detective Controls](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server-Detective-Control-Cheat-Sheet)
+* [SQL Server Detective Controls](https://github.com/NetSPI/PowerUpSQL/wiki/SQL-Server-Detective-Control-Cheat-Sheet)
 
 ## PowerUpSQL Blogs
 
