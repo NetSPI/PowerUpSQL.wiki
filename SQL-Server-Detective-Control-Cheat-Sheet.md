@@ -104,6 +104,7 @@ Description: This event applies to the SQL Server Agent and database level chang
 * "sp_add_trusted_assembly" Watch for unauthorized usage.
 
 ## Listing SQL Server Audit Policies and Specifications<a name="4"></a>
+As an attacker it's particularly useful to know what audit policies are in place so they can be removed or avoided.  Below are some queries to get you started.
 
 **Listing Audits**
 
