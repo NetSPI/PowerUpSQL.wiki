@@ -1,4 +1,4 @@
-Below is a cheat sheet for configuring useful SQL Server detective controls as a defender, and detecting/bypassing those controls as an attacker.  
+Below is a cheat sheet that can be used for configuring SQL Server audit policies to log and detect potentially malicious behavior.  It also includes some TSQL cheats for viewing the current audit policies so they can be avoided during red team and penetration test engagements.
 
 ## SQL Server Detective Control Primary
 SQL Server supports audit policies that can monitor server level configuration changes and query execution.  All of which can be logged directly to the Windows Application log. Below are some links that provide a little more background.  Feel free to read ahead if you just want TSQL queries. :)
@@ -8,7 +8,7 @@ SQL Server supports audit policies that can monitor server level configuration c
 
 ## Configuring SQL Server Audit Policies and Specifications
 This TSQL script can be used to configure SQL Server to log events commonly associated with operating system command execution to the Windows Application log.  It requires sysadmin privileges to run successfully.
-**Removal Example**
+
 **Create an Audit Policy**
 
 This will create an audit policy that the server and database specifications can be linked to.
@@ -24,15 +24,15 @@ WITH (STATE = ON)
 
 **Audit For Server Configuration Changes**
 
-This TSQL sample will enable auditing of server level configuration changes and any changes to the audit configuration itself.
+This TSQL sample will enable auditing of server level configuration changes and any changes to the audit configuration itself. More server-level auditing groups can be found [HERE](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-2017).
 <pre>
 -- Server: Audit server configuration changes
 -- Windows Log: Application
 -- Events: 15457 
 CREATE SERVER AUDIT SPECIFICATION [Audit_Server_Configuration_Changes]
 FOR SERVER AUDIT TestAudit
-ADD (AUDIT_CHANGE_GROUP), 						-- Audit for Audit changes
-ADD (SERVER_OPERATION_GROUP)  					        -- Audit for server changes
+ADD (AUDIT_CHANGE_GROUP), 	-- Audit for Audit changes
+ADD (SERVER_OPERATION_GROUP)  	-- Audit for server changes
 WITH (STATE = ON)
 </pre>
 
@@ -56,10 +56,10 @@ WITH (STATE = ON)
 use master
 CREATE DATABASE AUDIT SPECIFICATION [Audit_OSCMDEXEC]
 FOR SERVER AUDIT [TestAudit]
-ADD (EXECUTE ON OBJECT::[dbo].[xp_cmdshell] BY [dbo]),					-- Audit xp_cmdshell execution
-ADD (EXECUTE ON OBJECT::[dbo].[sp_addextendedproc] BY [dbo]),				-- Audit additional of custom extended stored procedures
-ADD (EXECUTE ON OBJECT::[dbo].[sp_execute_external_script] BY [dbo]), 			-- Audit execution of external scripts such as R and Python
-ADD (EXECUTE ON OBJECT::[dbo].[Sp_oacreate] BY [dbo])					-- Audit OLE Automation Procedure execution
+ADD (EXECUTE ON OBJECT::[dbo].[xp_cmdshell] BY [dbo]),			-- Audit xp_cmdshell execution
+ADD (EXECUTE ON OBJECT::[dbo].[sp_addextendedproc] BY [dbo]),		-- Audit for new custom extended stored procedures
+ADD (EXECUTE ON OBJECT::[dbo].[sp_execute_external_script] BY [dbo]), 	-- Audit for external scripts like R and Python
+ADD (EXECUTE ON OBJECT::[dbo].[Sp_oacreate] BY [dbo])			-- Audit OLE Automation Procedure execution
 WITH (STATE = ON)
 </pre>
 
