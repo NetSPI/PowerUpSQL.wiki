@@ -6,7 +6,94 @@ SQL Server supports audit policies that can monitor server level configuration c
 * [SQL Server Audit Policy - Server Audit Specifications (DDL)](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/create-a-server-audit-and-server-audit-specification?view=sql-server-2017)
 * [SQL Server Audit Policy - Database Audit Specifications (DML)](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/create-a-server-audit-and-database-audit-specification?view=sql-server-2017)
 
-## Detecting Existing Controls
+## Configuring SQL Server Audit Policies and Specifications
+This TSQL script can be used to configure SQL Server to log events commonly associated with operating system command execution to the Windows Application log.  It requires sysadmin privileges to run successfully.
+**Removal Example**
+**Create an Audit Policy**
+
+This will create an audit policy that the server and database specifications can be linked to.
+<pre>
+-- Create and Enable Audit Policies
+USE master 
+CREATE SERVER AUDIT TestAudit
+TO APPLICATION_LOG 
+WITH (QUEUE_DELAY = 1000, ON_FAILURE = CONTINUE) 
+ALTER SERVER AUDIT TestAudit
+WITH (STATE = ON)
+</pre>
+
+**Audit For Server Configuration Changes**
+
+This TSQL sample will enable auditing of server level configuration changes and any changes to the audit configuration itself.
+<pre>
+-- Server: Audit server configuration changes
+-- Windows Log: Application
+-- Events: 15457 
+CREATE SERVER AUDIT SPECIFICATION [Audit_Server_Configuration_Changes]
+FOR SERVER AUDIT TestAudit
+ADD (AUDIT_CHANGE_GROUP), 						-- Audit for Audit changes
+ADD (SERVER_OPERATION_GROUP)  					        -- Audit for server changes
+WITH (STATE = ON)
+</pre>
+
+**Audit for Common Agent Job Activity**
+<pre>
+-- DATABASE: Audit common agent job activity
+-- Windows Log: Application
+-- Events: 33205 
+Use msdb
+CREATE DATABASE AUDIT SPECIFICATION [Audit_Agent_Jobs]
+FOR SERVER AUDIT [TestAudit]
+ADD (EXECUTE ON OBJECT::[dbo].[sp_add_job] BY [dbo])
+WITH (STATE = ON)
+</pre>
+
+**Audit for the Execution of Potentially Dangerous Procedures**
+<pre>
+-- DATABASE: Audit potentially dangerous procedures
+-- Windows Log: Application
+-- Events: 33205 
+use master
+CREATE DATABASE AUDIT SPECIFICATION [Audit_OSCMDEXEC]
+FOR SERVER AUDIT [TestAudit]
+ADD (EXECUTE ON OBJECT::[dbo].[xp_cmdshell] BY [dbo]),					-- Audit xp_cmdshell execution
+ADD (EXECUTE ON OBJECT::[dbo].[sp_addextendedproc] BY [dbo]),				-- Audit additional of custom extended stored procedures
+ADD (EXECUTE ON OBJECT::[dbo].[sp_execute_external_script] BY [dbo]), 			-- Audit execution of external scripts such as R and Python
+ADD (EXECUTE ON OBJECT::[dbo].[Sp_oacreate] BY [dbo])					-- Audit OLE Automation Procedure execution
+WITH (STATE = ON)
+</pre>
+
+## Detecting High Risk Behavior via Basic Event Log Analysis
+The event IDs listed below can be filtered for specific keywords to help identify potential malicious behavior in SQL Server. White noise will vary depending on how the SQL Server is typically used, but this should at least offer a starting point.
+
+**Windows Application Log**
+<br>
+**Event ID: 15457**
+<br>
+Description: This event is associated with server configuration changes.
+<br>Filter for events with the following keywords/strings:
+
+* Configuration option 'external scripts enabled' changed from 0 to 1. Run the RECONFIGURE statement to install.
+* Configuration option 'Ole Automation Procedures' changed from 0 to 1. Run the RECONFIGURE statement to install.
+* Configuration option 'clr enabled' changed from 0 to 1. Run the RECONFIGURE statement to install.
+* Configuration option 'clr strict security' changed from 0 to 1. Run the RECONFIGURE statement to install.
+* Configuration option 'xp_cmdshell' changed from 0 to 1. Run the RECONFIGURE statement to install.
+* Configuration option 'Ad Hoc Distributed Queries' changed from 0 to 1. Run the RECONFIGURE statement to install.
+
+**Windows Application Log**
+<br>
+**Event ID: 33205**
+<br>
+Description: This event applies to the SQL Server Agent and database level changes. 
+<br>Filter for events with the following keywords/strings:
+
+* msdb.dbo.sp_add_job Watch for potentially malicious ActiveX, cmdexec, and powershell jobs.
+* "sp_execute_external_script" Watch for cmd.exe and similar calls. 
+* "sp_OACreate" Watch for Sp_oacreate 'wscript.shell’ and similar calls
+* "sp_addextendedproc" Watch for any usage.
+* "sp_add_trusted_assembly" Watch for unauthorized usage.
+
+## Listing Audit Policies and Specifications
 
 **Listing Audits**
 
@@ -100,117 +187,29 @@ DROP SERVER AUDIT TestAudit
 
 **Disable Example**
 <pre>
--- Remove Audit_Server_Configuration_Changes server specification
+-- Disable Audit_Server_Configuration_Changes server specification
 use master
 ALTER SERVER AUDIT SPECIFICATION [Audit_Server_Configuration_Changes]
 WITH (STATE = OFF)
 </pre>
 
 <pre>
--- Remove Audit_OSCMDEXEC database specification
+-- Disable Audit_OSCMDEXEC database specification
 USE master
 ALTER DATABASE AUDIT SPECIFICATION [Audit_OSCMDEXEC]
 WITH (STATE = OFF)
 </pre>
 
 <pre>
--- Remove Audit_Agent_Jobs database specification
+-- Disable Audit_Agent_Jobs database specification
 USE msdb
 ALTER DATABASE AUDIT SPECIFICATION [Audit_Agent_Jobs]
 WITH (STATE = OFF)
 </pre>
 
 <pre>
--- Remove TestAudit audit policy
+-- Disable TestAudit audit policy
 ALTER SERVER AUDIT TestAudit
 WITH (STATE = OFF)
 </pre>
 
-## Configuring SQL Server Audit Policies and Specifications
-This TSQL script can be used to configure SQL Server to log events commonly associated with operating system command execution to the Windows Application log.  It requires sysadmin privileges to run successfully.
-**Removal Example**
-**Create an Audit Policy**
-
-This will create an audit policy that the server and database specifications can be linked to.
-<pre>
--- Create and Enable Audit Policies
-USE master 
-CREATE SERVER AUDIT TestAudit
-TO APPLICATION_LOG 
-WITH (QUEUE_DELAY = 1000, ON_FAILURE = CONTINUE) 
-ALTER SERVER AUDIT TestAudit
-WITH (STATE = ON)
-</pre>
-
-**Audit For Server Configuration Changes**
-
-This TSQL sample will enable auditing of server level configuration changes and any changes to the audit configuration itself.
-<pre>
--- Server: Audit server configuration changes
--- Windows Log: Application
--- Events: 15457 
-CREATE SERVER AUDIT SPECIFICATION [Audit_Server_Configuration_Changes]
-FOR SERVER AUDIT TestAudit
-ADD (AUDIT_CHANGE_GROUP), 						-- Audit for Audit changes
-ADD (SERVER_OPERATION_GROUP)  					        -- Audit for server changes
-WITH (STATE = ON)
-</pre>
-
-**Audit for Common Agent Job Activity**
-<pre>
--- DATABASE: Audit common agent job activity
--- Windows Log: Application
--- Events: 33205 
-Use msdb
-CREATE DATABASE AUDIT SPECIFICATION [Audit_Agent_Jobs]
-FOR SERVER AUDIT [TestAudit]
-ADD (EXECUTE ON OBJECT::[dbo].[sp_add_job] BY [dbo])
-WITH (STATE = ON)
-</pre>
-
-**Audit for the Execution of Potentially Dangerous Procedures**
-<pre>
--- DATABASE: Audit potentially dangerous procedures
--- Windows Log: Application
--- Events: 33205 
-use master
-CREATE DATABASE AUDIT SPECIFICATION [Audit_OSCMDEXEC]
-FOR SERVER AUDIT [TestAudit]
-ADD (EXECUTE ON OBJECT::[dbo].[xp_cmdshell] BY [dbo]),					-- Audit xp_cmdshell execution
-ADD (EXECUTE ON OBJECT::[dbo].[sp_addextendedproc] BY [dbo]),				-- Audit additional of custom extended stored procedures
-ADD (EXECUTE ON OBJECT::[dbo].[sp_execute_external_script] BY [dbo]), 			-- Audit execution of external scripts such as R and Python
-ADD (EXECUTE ON OBJECT::[dbo].[Sp_oacreate] BY [dbo])					-- Audit OLE Automation Procedure execution
-WITH (STATE = ON)
-</pre>
-
-## Detecting High Risk Behavior via Basic Event Log Analysis
-The event IDs listed below can be filtered for specific keywords to help identify potential malicious behavior in SQL Server. White noise will vary depending on how the SQL Server is typically used, but this should at least offer a starting point.
-
-**Windows Application Log**
-<br>
-**Event ID: 15457**
-<br>
-Description: This event is associated with server configuration changes.
-<br>Filter for events with the following keywords/strings:
-
-* Configuration option 'external scripts enabled' changed from 0 to 1. Run the RECONFIGURE statement to install.
-* Configuration option 'Ole Automation Procedures' changed from 0 to 1. Run the RECONFIGURE statement to install.
-* Configuration option 'clr enabled' changed from 0 to 1. Run the RECONFIGURE statement to install.
-* Configuration option 'clr strict security' changed from 0 to 1. Run the RECONFIGURE statement to install.
-* Configuration option 'xp_cmdshell' changed from 0 to 1. Run the RECONFIGURE statement to install.
-* Configuration option 'Ad Hoc Distributed Queries' changed from 0 to 1. Run the RECONFIGURE statement to install.
-
-**Windows Application Log**
-<br>
-**Event ID: 33205**
-<br>
-Description: This event applies to the SQL Server Agent and database level changes. 
-<br>Filter for events with the following keywords/strings:
-
-* msdb.dbo.sp_add_job Watch for potentially malicious ActiveX, cmdexec, and powershell jobs.
-* "sp_execute_external_script" Watch for cmd.exe and similar calls. 
-* "sp_OACreate" Watch for Sp_oacreate 'wscript.shell’ and similar calls
-* "sp_addextendedproc" Watch for any usage.
-* "sp_add_trusted_assembly" Watch for unauthorized usage.
-
-NOTE: Make sure to enabled the auditing as shown below.
