@@ -103,7 +103,7 @@ Description: This event applies to the SQL Server Agent and database level chang
 * "sp_addextendedproc" Watch for any usage.
 * "sp_add_trusted_assembly" Watch for unauthorized usage.
 
-## Listing Audit Policies and Specifications<a name="4"></a>
+## Listing SQL Server Audit Policies and Specifications<a name="4"></a>
 
 **Listing Audits**
 
@@ -156,7 +156,7 @@ JOIN sys.database_audit_specification_details AS d
 ON s.database_specification_id = d.database_specification_id 
 </pre>
 
-## Bypassing Audit Policies<a name="5"></a>
+## Bypassing SQL Server Audit Policies<a name="5"></a>
 
 There are primarily three approaches for bypassing SQL Server audit controls:
 * **Remove** them.  This requires sysadmin privileges, can trigger additional alerts, and is not recommended.
