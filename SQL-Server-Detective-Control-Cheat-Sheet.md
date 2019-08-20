@@ -64,7 +64,7 @@ WITH (STATE = ON)
 </pre>
 
 ## Detecting High Risk Behavior via Basic Event Log Analysis
-The event IDs listed below can be filtered for specific keywords to help identify potential malicious behavior in SQL Server. White noise will vary depending on how the SQL Server is typically used, but this should at least offer a starting point.
+The event IDs listed below can be filtered for specific keywords to help identify potential malicious behavior in SQL Server. White noise will vary depending on how the SQL Server is typically used, but this should at least offer a starting point. More database-level auditing groups can be found [HERE](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-2017).
 
 **Windows Application Log**
 <br>
