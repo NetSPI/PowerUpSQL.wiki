@@ -24,7 +24,7 @@ WITH (STATE = ON)
 
 **Audit For Server Configuration Changes**
 
-This TSQL sample will enable auditing of server level configuration changes and any changes to the audit configuration itself. More server-level auditing groups can be found [HERE](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-2017).
+This TSQL sample will enable auditing of server level configuration changes and any changes to the audit configuration itself. 
 <pre>
 -- Server: Audit server configuration changes
 -- Windows Log: Application
@@ -37,6 +37,8 @@ WITH (STATE = ON)
 </pre>
 
 **Audit for Common Agent Job Activity**
+
+This TSQL sample will enable auditing of agent job activity. More server-level auditing groups can be found [HERE](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-2017).
 <pre>
 -- DATABASE: Audit common agent job activity
 -- Windows Log: Application
@@ -49,6 +51,8 @@ WITH (STATE = ON)
 </pre>
 
 **Audit for the Execution of Potentially Dangerous Procedures**
+
+More database-level auditing groups can be found [HERE](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-2017).
 <pre>
 -- DATABASE: Audit potentially dangerous procedures
 -- Windows Log: Application
@@ -64,7 +68,7 @@ WITH (STATE = ON)
 </pre>
 
 ## Detecting High Risk Behavior via Basic Event Log Analysis
-The event IDs listed below can be filtered for specific keywords to help identify potential malicious behavior in SQL Server. White noise will vary depending on how the SQL Server is typically used, but this should at least offer a starting point. More database-level auditing groups can be found [HERE](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-2017).
+The event IDs listed below can be filtered for specific keywords to help identify potential malicious behavior in SQL Server. White noise will vary depending on how the SQL Server is typically used, but this should at least offer a starting point. 
 
 **Windows Application Log**
 <br>
