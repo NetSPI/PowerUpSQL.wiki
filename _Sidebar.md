@@ -34,6 +34,7 @@
 * [Attacking Trustworthy Databases](https://blog.netspi.com/hacking-sql-server-stored-procedures-part-1-untrustworthy-databases/)
 * [Enumerating Logins and Domain Accounts via SQL Server](https://blog.netspi.com/hacking-sql-server-procedures-part-4-enumerating-domain-accounts/)
 * [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
+* [Exploiting Glogal Temporary Tables](https://blog.netspi.com/exploiting-sql-server-global-temporary-table-race-conditions)
 
 ## PowerUpSQL Talks
 * 2018 Aug  [BH Arsenal Video](https://youtu.be/UX_tBJQtqW0)
