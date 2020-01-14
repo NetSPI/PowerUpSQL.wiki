@@ -10,6 +10,17 @@ Below is a list of some of the most common PowerUpSQL functions used during pent
 |List SQL Servers using a specific domain account| `Get-SQLInstanceDomain -Verbose -DomainAccount SQLSvc`
 |List shared domain user SQL Server service accounts|`Get-SQLInstanceDomain -Verbose \| Group-Object DomainAccount \| Sort-Object count -Descending \| select Count,Name \| Where-Object {($_.name -notlike "*$") -and ($_.count -gt 1) }`
 
+## SQL Server Authentication Cheats
+All PowerUpSQL functions support authenticating directly to a known SQL Server instance without having to perform discovery first.  You can authenticate using the current domain user credentials or provide an SQL Server login. All PowerUpSQL functions will attempt to authenticate to the provided instance as the current domain user if the username/password parameters are not provided. This also applies if you're running PowerShell through runas /netonly. 
+
+Below are some basic examples using the "Get-SQLQuery" function.
+
+|Description|Command Examples|
+|:--------------------------------|:-----------|
+|Authenticating to a known SQL Server instance as the current domain user.  |<strong>Current Domain User</strong><br>`Get-SQLQuery -Verbose -Instance "10.2.2.5,1433"`
+|Authenticating to a known SQL Server instance using a SQL Server login.| <strong>Server and Instance Name</strong><br>`Get-SQLQuery -Verbose -Instance "servername\instancename" -username testuser -password testpass`<br><br><strong>IP and Instance Name</strong><br>`Get-SQLQuery -Verbose -Instance "10.2.2.5\instancename" -username testuser -password testpass`<br><br><strong>IP and Port</strong><br>`Get-SQLQuery -Verbose -Instance "10.2.2.5,1433" -username testuser -password testpass`
+
+
 ## SQL Server Login Test Cheats
 |Description|Command|
 |:--------------------------------|:-----------|
