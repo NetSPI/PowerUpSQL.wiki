@@ -63,6 +63,7 @@
 * [OS Admin to Sysadmin-Impersonation](https://vimeo.com/216061463)
 * [Audit Configurations](https://www.youtube.com/watch?v=b1gb3v1WWmo)
 * [Find Sensitive Data](https://www.youtube.com/watch?v=EfQHaYu_OyU)
+* [Attacking SQL Server CLR Assemblies Webinar](https://www.youtube.com/watch?v=A_hZHwisRxc&feature=emb_title)
 
 ## Function Categories
 
