@@ -78,3 +78,7 @@
 * [Common](https://github.com/NetSPI/PowerUpSQL/wiki/Common-Functions)
 * [Utility](https://github.com/NetSPI/PowerUpSQL/wiki/Utility-Functions)
 * [Third Party](https://github.com/NetSPI/PowerUpSQL/wiki/Third-Party-Functions)
+
+## Related Project
+* [SQLC2](https://github.com/NetSPI/SQLC2)
+* [DAFT] (https://github.com/NetSPI/DAFT)
