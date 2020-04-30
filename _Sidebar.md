@@ -81,4 +81,4 @@
 
 ## Related Project
 * [SQLC2](https://github.com/NetSPI/SQLC2)
-* [DAFT] (https://github.com/NetSPI/DAFT)
+* [DAFT](https://github.com/NetSPI/DAFT)
