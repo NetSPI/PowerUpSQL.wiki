@@ -80,6 +80,7 @@
 * [Third Party](https://github.com/NetSPI/PowerUpSQL/wiki/Third-Party-Functions)
 
 ## Related Projects
-* [SQLC2](https://github.com/NetSPI/SQLC2)
 * [DAFT](https://github.com/NetSPI/DAFT)
+* [Evil SQL Client] (https://github.com/netspi/esc)
+* [SQLC2](https://github.com/NetSPI/SQLC2)
 * [SQL Injection Wiki](https://sqlwiki.netspi.com/)
