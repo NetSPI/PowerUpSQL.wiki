@@ -81,6 +81,6 @@
 
 ## Related Projects
 * [DAFT](https://github.com/NetSPI/DAFT)
-* [Evil SQL Client](https://github.com/netspi/esc)
+* [Evil SQL Client (ESC)](https://github.com/netspi/esc)
 * [SQLC2](https://github.com/NetSPI/SQLC2)
 * [SQL Injection Wiki](https://sqlwiki.netspi.com/)
