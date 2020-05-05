@@ -82,3 +82,4 @@
 ## Related Projects
 * [SQLC2](https://github.com/NetSPI/SQLC2)
 * [DAFT](https://github.com/NetSPI/DAFT)
+* [SQLi Wiki](https://sqlwiki.netspi.com/)
