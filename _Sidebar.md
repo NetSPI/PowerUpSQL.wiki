@@ -37,6 +37,8 @@
 * [Exploiting Global Temporary Tables](https://blog.netspi.com/exploiting-sql-server-global-temporary-table-race-conditions)
 
 ## PowerUpSQL Talks
+* 2020 May  [Troopers20 Video](https://www.youtube.com/watch?v=Y0kD-xCZ3aI) 
+* 2020 May  [Troopers20 Slides](https://www.slideshare.net/nullbind/troopers-20-sql-server-hacking-tips-for-active-directory-environments)
 * 2018 Aug  [BH Arsenal Video](https://youtu.be/UX_tBJQtqW0)
 * 2018 Aug  [BH Arsenal Slides](https://bit.ly/2OxbGYy)
 * 2017 SEPT [DerbyCon7 Video](https://m.youtube.com/watch?v=A_KC6q1vEr0)
