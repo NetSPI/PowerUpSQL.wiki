@@ -185,6 +185,11 @@ Common Commands:
 
    `C:\Windows\Microsoft\.NETFrameworkv\2.0.50727\aspnet_regiis.exe -pdf "connectionStrings" c:\MyTestSite`
 
+## .dtsx Files
+https://docs.microsoft.com/en-us/sql/integration-services/ssis-package-format?view=sql-server-2014
+
+ `dir /s /b | find /I "*.dtsx*"`
+
 ## .bacpac Files
 https://blogs.msdn.microsoft.com/azuresqldbsupport/2017/08/16/editing-a-bacpac-file/
 
