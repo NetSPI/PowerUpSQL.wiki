@@ -16,7 +16,7 @@ Important Note: PowerUpSQL is used for direct attacks against SQL Server.  Curre
 
 * Author: Scott Sutherland (@_nullbind)
 * Major Contributors: Antti Rantasaari, Eric Gruber (@egru), Thomas Elling (@thomaselling)
-* Contributors: Alexander Leary (@0xbadjuju), @leoloobeek, Andrew Luke(@Sw4mpf0x), Mike Manzotti (@mmanzo_), @cobbr_io, @mariuszbit, @0xe7, phackt(@phackt_ul), and @ktaranov
+* Contributors: Alexander Leary (@0xbadjuju), @leoloobeek, Andrew Luke(@Sw4mpf0x), Mike Manzotti (@mmanzo_), @cobbr_io, @mariuszbit, @0xe7, phackt(@phackt_ul), @vsamiamv, and @ktaranov
 
 ### Issue Reports
 
