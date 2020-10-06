@@ -157,7 +157,7 @@ GO
 </pre>
 
 **sys.fn_trace_gettable**
-Note: Requires ALTER TRACE permission on the server.
+<br>Note: Requires ALTER TRACE permission on the server.
 <pre>
 -- Read trace file into temp table
 SELECT * INTO temp_trc  
