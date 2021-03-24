@@ -82,7 +82,8 @@ Below are some basic examples using the "Get-SQLQuery" function.
 
 ## Active Directory Recon through SQL Server
 
-The list of functions below can be used to query Active Directory through SQL Server.  For more details and examples please visit [https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions](https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions)
+The list of functions below can be used to query Active Directory through SQL Server.  
+For more details and examples please visit the associated blog ([https://blog.netspi.com/dumping-active-directory-domain-info-with-powerupsql](https://blog.netspi.com/dumping-active-directory-domain-info-with-powerupsql)) or the detailed wiki page [https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions](https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions)
 
 |Function Name                 |Description |
 |:-----------------------------|:-----------|
