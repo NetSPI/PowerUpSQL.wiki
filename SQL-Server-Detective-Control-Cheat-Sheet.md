@@ -207,10 +207,10 @@ The event IDs listed below can be filtered for specific keywords to help identif
 
 **Windows Application Log**
 <br>
-**Event ID: 15457 - Command Execution**
+**Event ID: 15457**
 <br>
 Description: This event is associated with server configuration changes.
-<br>Filter for events with the following keywords/strings:
+<br>Filter for events with the following keywords/strings  associated with command execution:
 
 * Configuration option 'external scripts enabled' changed from 0 to 1. Run the RECONFIGURE statement to install.
 * Configuration option 'Ole Automation Procedures' changed from 0 to 1. Run the RECONFIGURE statement to install.
@@ -221,10 +221,10 @@ Description: This event is associated with server configuration changes.
 
 **Windows Application Log**
 <br>
-**Event ID: 33205 - Command Execution**
+**Event ID: 33205**
 <br>
 Description: This event applies to the SQL Server Agent and database level changes. 
-<br>Filter for events with the following keywords/strings:
+<br>Filter for events with the following keywords/strings associated with command execution:
 
 * msdb.dbo.sp_add_job Watch for potentially malicious ActiveX, cmdexec, and powershell jobs.
 * "sp_execute_external_script" Watch for cmd.exe and similar calls. 
@@ -234,10 +234,10 @@ Description: This event applies to the SQL Server Agent and database level chang
 
 **Windows Application Log**
 <br>
-**Event ID: 33205 - Linked Server Abuse**
+**Event ID: 33205**
 <br>
 Description: This event applies to the SQL Server Agent and database level changes. 
-<br>Filter for events with the following keywords/strings:
+<br>Filter for events and patterns associated with Linked Server Abuse:
 
 * Monitor for multiple queries for SQL Server links. All link crawling will require querying SQL Server for a list of SQL Server links from the sysservers table.  After enabling and configuring the database audit specification above, Windows Application log event 33205 should be generated any time that table is queried. Those logs will likely include the string "sysservers" or "sp_linkedservers".  While querying for linked servers is only a medium-fidelity indicator of malicious activity, it can be an early indicator of potential SQL Server link abuse.  Especially, if 5 or more 33205 events are observed with the prementioned strings within a minute or less that have originated from multiple servers.
 * Monitor for SQL Server link creation. When attackers are using SQL Server links for lateral movement they may also create their own links to move between SQL Server instances.  The creation of links can also be used by attackers to read files, write files, and query Active Directory.  After enabling and configuring the database audit specification above, Windows Application log event 33205 should be generated any time those actions occurs. Those logs will likely include the string "sp_addlinkedserver", "sp_addserver", "sp_addlinkedsrvlogin", or "sp_serveroption".  While adding a new linked servers is not a high-fidelity indicator of malicious activity, it can be a indicator of potential SQL Server link abuse.  
