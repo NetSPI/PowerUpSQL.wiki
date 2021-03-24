@@ -28,7 +28,7 @@ ALTER SERVER AUDIT TestAudit
 WITH (STATE = ON)
 </pre>
 
-**Audit For Server Configuration Changes**
+**Create Server Specification to Audit for Server Configuration Changes**
 
 This TSQL sample will enable auditing of server level configuration changes and any changes to the audit configuration itself. 
 <pre>
@@ -42,7 +42,7 @@ ADD (SERVER_OPERATION_GROUP)  	-- Audit for server changes
 WITH (STATE = ON)
 </pre>
 
-**Audit for Common Agent Job Activity**
+**Create Database Specification to Audit for Common Agent Job Activity**
 
 This TSQL sample will enable auditing of agent job activity. More server-level auditing groups can be found [HERE](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-2017).
 <pre>
@@ -56,7 +56,7 @@ ADD (EXECUTE ON OBJECT::[dbo].[sp_add_job] BY [dbo])
 WITH (STATE = ON)
 </pre>
 
-**Audit for the Execution of Potentially Dangerous Procedures**
+**Create Database Specification to Audit for the Execution of Potentially Dangerous Procedures**
 
 More database-level auditing groups can be found [HERE](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-2017).
 <pre>
@@ -71,6 +71,134 @@ ADD (EXECUTE ON OBJECT::[dbo].[sp_addextendedproc] BY [dbo]),		-- Audit for new 
 ADD (EXECUTE ON OBJECT::[dbo].[sp_execute_external_script] BY [dbo]), 	-- Audit for external scripts like R and Python
 ADD (EXECUTE ON OBJECT::[dbo].[Sp_oacreate] BY [dbo])			-- Audit OLE Automation Procedure execution
 WITH (STATE = ON)
+</pre>
+
+**View Audit Policies to Verify Configurations**
+<pre>
+-- View audits
+SELECT * FROM sys.dm_server_audit_status
+
+-- View server specifications
+SELECT audit_id, 
+a.name as audit_name, 
+s.name as server_specification_name, 
+d.audit_action_name, 
+s.is_state_enabled, 
+d.is_group, 
+d.audit_action_id, 
+s.create_date, 
+s.modify_date 
+FROM sys.server_audits AS a 
+JOIN sys.server_audit_specifications AS s 
+ON a.audit_guid = s.audit_guid 
+JOIN sys.server_audit_specification_details AS d 
+ON s.server_specification_id = d.server_specification_id 
+
+-- View database specifications
+SELECT a.audit_id, 
+a.name as audit_name, 
+s.name as database_specification_name, 
+d.audit_action_name, 
+d.major_id,
+OBJECT_NAME(d.major_id) as object,
+s.is_state_enabled, 
+d.is_group, s.create_date, 
+s.modify_date, 
+d.audited_result 
+FROM sys.server_audits AS a 
+JOIN sys.database_audit_specifications AS s 
+ON a.audit_guid = s.audit_guid 
+JOIN sys.database_audit_specification_details AS d 
+ON s.database_specification_id = d.database_specification_id 
+</pre>
+
+## Configure Auditing to Detect Potential SQL Server Link Abuse<a name="2"></a>
+This TSQL script can be used to configure SQL Server to log events commonly associated with linked server abuse to the Windows Application log.  It requires sysadmin privileges to run successfully. At a minimum, linked servers are commonly used by attackers for data access, lateral movement, privilege escalation, file uploads, file downloads, and Active Directory recon.
+
+**Create and Enable Audit Policies **
+Define an audit and define where the output should go.
+<pre>
+USE master 
+CREATE SERVER AUDIT AuditMyLinkedServers
+TO APPLICATION_LOG 
+WITH (QUEUE_DELAY = 1000, ON_FAILURE = CONTINUE) 
+ALTER SERVER AUDIT AuditMyLinkedServers
+WITH (STATE = ON)
+</pre>
+
+**Create Server Audit Specification to Watch for Link Creation**
+Monitor for modifications to the server configuration and the audit configuration itself.
+<pre>
+-- Server: Audit server configuration changes
+-- Windows Log: Application
+-- Events: 15457 
+CREATE SERVER AUDIT SPECIFICATION [Audit_Server_Configuration_Changes]
+FOR SERVER AUDIT [AuditMyLinkedServers]
+ADD (AUDIT_CHANGE_GROUP), 								-- Audit Audit changes
+ADD (SERVER_OPERATION_GROUP),  								-- Audit server changes
+ADD (FAILED_LOGIN_GROUP)                                                                -- Audit failed logins 
+WITH (STATE = ON)
+</pre>
+
+**Create Database Audit Specification to Monitor for Linked Server Events**
+These actions encompass data manipulation languages (DML) and data definition language (DDL) operations.   An example of a DML operation would be a 
+SELECT, UPDATE, or INSERT statement. An example of a DDL operation would be a CREATE, DROP, or ALTER statement.  
+<pre>
+-- DATABASE: Audit potentially dangerous procedures
+-- Windows Log: Application
+-- Events: 33205 
+USE master
+CREATE DATABASE AUDIT SPECIFICATION [Audit_SysServers]
+FOR SERVER AUDIT [AuditMyLinkedServers]
+ADD (AUDIT_CHANGE_GROUP),                                                  -- Changes to AUDIT configuration
+ADD (SELECT ON OBJECT::[MASTER].[dbo].[sysservers] BY [dbo]),              -- Log listing links via sysserver access
+ADD (EXECUTE ON OBJECT::[MASTER].[dbo].[sp_linkedservers] BY [dbo]),       -- Log listing links via sp_linkedservers 
+ADD (EXECUTE ON OBJECT::[MASTER].[dbo].[sp_addlinkedserver] BY [dbo]),     -- Add linked server
+ADD (EXECUTE ON OBJECT::[MASTER].[dbo].[sp_addserver] BY [dbo]),           -- Add linked server
+ADD (EXECUTE ON OBJECT::[MASTER].[dbo].[sp_dropserver] BY [dbo]),          -- Drop linked server
+ADD (EXECUTE ON OBJECT::[MASTER].[dbo].[sp_addlinkedsrvlogin] BY [dbo]),   -- Log linked server user configuration 
+ADD (EXECUTE ON OBJECT::[MASTER].[dbo].[sp_droplinkedsrvlogin] BY [dbo]),  -- Log linked server user configuration 
+ADD (EXECUTE ON OBJECT::[MASTER].[dbo].[sp_serveroption] BY [dbo])         -- Configured linked server settings
+WITH (STATE = ON)
+</pre>
+
+**View Audit Policies to Verify Configurations**
+<pre>
+-- View audits
+SELECT * FROM sys.dm_server_audit_status
+
+-- View server specifications
+SELECT audit_id, 
+a.name as audit_name, 
+s.name as server_specification_name, 
+d.audit_action_name, 
+s.is_state_enabled, 
+d.is_group, 
+d.audit_action_id, 
+s.create_date, 
+s.modify_date 
+FROM sys.server_audits AS a 
+JOIN sys.server_audit_specifications AS s 
+ON a.audit_guid = s.audit_guid 
+JOIN sys.server_audit_specification_details AS d 
+ON s.server_specification_id = d.server_specification_id 
+
+-- View database specifications
+SELECT a.audit_id, 
+a.name as audit_name, 
+s.name as database_specification_name, 
+d.audit_action_name, 
+d.major_id,
+OBJECT_NAME(d.major_id) as object,
+s.is_state_enabled, 
+d.is_group, s.create_date, 
+s.modify_date, 
+d.audited_result 
+FROM sys.server_audits AS a 
+JOIN sys.database_audit_specifications AS s 
+ON a.audit_guid = s.audit_guid 
+JOIN sys.database_audit_specification_details AS d 
+ON s.database_specification_id = d.database_specification_id 
 </pre>
 
 ## Detecting High Risk Behavior via Basic Event Log Analysis<a name="3"></a>
