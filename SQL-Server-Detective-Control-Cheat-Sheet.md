@@ -12,7 +12,7 @@ SQL Server supports audit policies that can monitor server level configuration c
 * [SQL Server Audit Policy - Server Audit Specifications (DDL)](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/create-a-server-audit-and-server-audit-specification?view=sql-server-2017)
 * [SQL Server Audit Policy - Database Audit Specifications (DML)](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/create-a-server-audit-and-database-audit-specification?view=sql-server-2017)
 
-## Configure Auditing to Detect Command OS Command Execution<a name="2"></a>
+## Configure Auditing to Detect Common OS Command Execution Techniques<a name="2"></a>
 This TSQL script can be used to configure SQL Server to log events commonly associated with operating system command execution to the Windows Application log.  It requires sysadmin privileges to run successfully.
 
 **Create an Audit Policy**
