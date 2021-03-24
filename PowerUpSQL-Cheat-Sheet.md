@@ -80,7 +80,7 @@ Below are some basic examples using the "Get-SQLQuery" function.
 |Create a DLL and SQL command that can be used to import a CLR assembly to execute OS commands.| `Create-SQLFileCLRDll -Verbose -ProcedureName runcmd -OutDir c:\temp -OutFile evil`
 |Get a list of Shared SQL Server service accounts| `Get-SQLInstanceDomain -Verbose  \| Select-Object DomainAccount, ComputerName -Unique \| Group-Object DomainAccount \| Sort-Object Count -Descending` <br><br> Note: Any count greater than 1 indicates a domain account used on multiple systems that could potentially be used for SMB Relay attacks.`
 
-## Active Directory Recon
+## Active Directory Recon through SQL Server
 
 The list of functions below can be used to query Active Directory through SQL Server.  For more details and examples please visit [https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions](https://github.com/NetSPI/PowerUpSQL/wiki/Active-Directory-Recon-Functions)
 
