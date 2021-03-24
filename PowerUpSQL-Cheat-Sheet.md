@@ -1,4 +1,4 @@
-Below is a list of some of the most common PowerUpSQL functions used during pentests.
+Below is a list of some of the most common PowerUpSQL functions used during pentests.  If you prefer to execute attack queries without PowerUpSQL, I've also created an offensive TSQL template repository [here](https://github.com/NetSPI/PowerUpSQL/tree/master/templates/tsql).
 
 ## SQL Server Discovery Cheats
 |Description|Command|
