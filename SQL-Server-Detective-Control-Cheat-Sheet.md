@@ -1,7 +1,8 @@
 Below is a cheat sheet that can be used for configuring SQL Server audit policies to log and detect potentially malicious behavior.  It also includes some TSQL cheats for viewing the current audit policies so they can be avoided during red team and penetration test engagements.
 
 [SQL Server Detective Control Primer](#1)<br>
-[Configuring SQL Server Audit Policies and Specifications](#2)<br>
+[Configure Auditing to Detect Common OS Command Execution Techniques](#2)<br>
+[Configure Auditing to Detect Potential SQL Server Link Abuse](#6)<br>
 [Detecting High Risk Behavior](#3)<br>
 [Listing SQL Server Audit Policies and Specifications](#4)<br>
 [Bypassing SQL Server Audit Policies](#5)<br>
@@ -112,7 +113,7 @@ JOIN sys.database_audit_specification_details AS d
 ON s.database_specification_id = d.database_specification_id 
 </pre>
 
-## Configure Auditing to Detect Potential SQL Server Link Abuse<a name="2"></a>
+## Configure Auditing to Detect Potential SQL Server Link Abuse<a name="6"></a>
 This TSQL script can be used to configure SQL Server to log events commonly associated with linked server abuse to the Windows Application log.  It requires sysadmin privileges to run successfully. At a minimum, linked servers are commonly used by attackers for data access, lateral movement, privilege escalation, file uploads, file downloads, and Active Directory recon.
 
 **Create and Enable Audit Policies **
