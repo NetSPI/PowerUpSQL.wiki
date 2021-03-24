@@ -207,7 +207,7 @@ The event IDs listed below can be filtered for specific keywords to help identif
 
 **Windows Application Log**
 <br>
-**Event ID: 15457**
+**Event ID: 15457 - Command Execution**
 <br>
 Description: This event is associated with server configuration changes.
 <br>Filter for events with the following keywords/strings:
@@ -221,7 +221,7 @@ Description: This event is associated with server configuration changes.
 
 **Windows Application Log**
 <br>
-**Event ID: 33205**
+**Event ID: 33205 - Command Execution**
 <br>
 Description: This event applies to the SQL Server Agent and database level changes. 
 <br>Filter for events with the following keywords/strings:
@@ -231,6 +231,19 @@ Description: This event applies to the SQL Server Agent and database level chang
 * "sp_OACreate" Watch for Sp_oacreate 'wscript.shell’ and similar calls
 * "sp_addextendedproc" Watch for any usage.
 * "sp_add_trusted_assembly" Watch for unauthorized usage.
+
+**Windows Application Log**
+<br>
+**Event ID: 33205 - Linked Server Abuse**
+<br>
+Description: This event applies to the SQL Server Agent and database level changes. 
+<br>Filter for events with the following keywords/strings:
+
+* Monitor for multiple queries for SQL Server links. All link crawling will require querying SQL Server for a list of SQL Server links from the sysservers table.  After enabling and configuring the database audit specification above, Windows Application log event 33205 should be generated any time that table is queried. Those logs will likely include the string "sysservers" or "sp_linkedservers".  While querying for linked servers is only a medium-fidelity indicator of malicious activity, it can be an early indicator of potential SQL Server link abuse.  Especially, if 5 or more 33205 events are observed with the prementioned strings within a minute or less that have originated from multiple servers.
+* Monitor for SQL Server link creation. When attackers are using SQL Server links for lateral movement they may also create their own links to move between SQL Server instances.  The creation of links can also be used by attackers to read files, write files, and query Active Directory.  After enabling and configuring the database audit specification above, Windows Application log event 33205 should be generated any time those actions occurs. Those logs will likely include the string "sp_addlinkedserver", "sp_addserver", "sp_addlinkedsrvlogin", or "sp_serveroption".  While adding a new linked servers is not a high-fidelity indicator of malicious activity, it can be a indicator of potential SQL Server link abuse.  
+* Monitor for excessive failed logins.  When links have been misconfigured or are out of date, it's not uncommon to see fail log attempts when crawling links.  However, this would be considered a low-fidelity indicator.  Using the server audit specification example above, it is possible to log failures to Windows Application log event ID 33205.  Windows Application log event ID 18456 will also be generated.  Those can then be identified by filtering for the string "Login failed for".  If 10 or more of those events occur within a minute from multiple sources it may be an indicator of links crawling or distributed dictionary attacks.  
+* Monitor for multiple instances of OpenQuery in single statement. SQL Server link crawling requires DML statements that use two or more instances of the string "OpenQuery".  While it may be possible to obfuscate that pattern, it should still be considered a high-fidelity indicator, because OpenQuery statements are not nested during legitimate use.  However, the SQL Server database audit specifications don't appear to support logging the use of arbitrary strings (a.k.a "OpenQuery") directly so it may require third-party software. Some alternative options may include SQL Server extended events, triggers, transactions logs, and profiler traces.  It may also be possible to create an agent job to query for cached query plans on a regular interval to review for the use of OpenQuery in TSQL statements, and then manually create a audit log with a custom stored procedure.
+
 
 ## Listing SQL Server Audit Policies and Specifications<a name="4"></a>
 As an attacker it's particularly useful to know what audit policies are in place so they can be removed or avoided.  Below are some queries to get you started.
