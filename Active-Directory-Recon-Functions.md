@@ -5,6 +5,7 @@ Important Notes:
 * The OLE DB ADSI provider limitation: Multi-valued attributes cannot be retrieved ex. "description" or "memberof". Will cause "Could not convert the data value due to reasons other than sign mismatch or overflow."
 * The OLE DB ADSI provider limitation: Paging is not supported. The max results returned is limited to the value set by AD ex. default usually 1000 in Server 2012.
 
+Raw TSQL query examples can be found [here](https://raw.githubusercontent.com/NetSPI/PowerUpSQL/master/templates/tsql/Get-SQLDomainUser-Example.sql), but below is a list of PowerUpSQL functions designed to streamline common use cases.
 
 |Function Name                 |Description |
 |:-----------------------------|:-----------|
