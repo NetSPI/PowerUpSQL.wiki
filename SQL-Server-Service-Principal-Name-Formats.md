@@ -29,4 +29,5 @@ setspn -s MSSQLSvc/server.domain.com:InstanceName DOMAIN\SQLServiceAccount
 
 ### References
 * https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/register-a-service-principal-name-for-kerberos-connections?view=sql-server-2017
+* https://docs.microsoft.com/en-us/sql/relational-databases/native-client/features/service-principal-name-spn-support-in-client-connections?view=sql-server-ver16
 
