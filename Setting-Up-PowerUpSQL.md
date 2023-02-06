@@ -13,9 +13,20 @@
 
     `&([scriptblock]::Create((new-object net.webclient).downloadstring("https://raw.githubusercontent.com/NetSPI/PowerUpSQL/master/PowerUpSQL.ps1")))`
 
-     **Note:** To run as an alternative domain user, use the runas command to launch PowerShell first. 
+     Alternatives to using system.net.webclient:
+     
+``` 
+   # WinHttp COM object (not proxy aware!)
+   $MyComObject = new-object -com WinHttp.WinHttpRequest.5.1
+   $MyComObject.open('GET','https://raw.githubusercontent.com/NetSPI/PowerUpSQL/master/PowerUpSQL.ps1',$false)
+   $MyComObject.send()
+   iex $MyComObject.responseText 
+```
 
-    `runas /noprofile /netonly /user:domain\user PowerShell.exe`
+     
+**Note:** To run as an alternative domain user, use the runas command to launch PowerShell first. 
+
+    runas /noprofile /netonly /user:domain\user PowerShell.exe
 
 ### Getting Command Help
 * To list functions from the module, type: `Get-Command -Module PowerUpSQL`
