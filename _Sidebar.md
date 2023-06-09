@@ -88,4 +88,4 @@
 * [SQL Injection Wiki](https://sqlwiki.netspi.com/)
 
 ## Recommended Content
-* [BLOG] https://www.tarlogic.com/blog/linked-servers-adsi-passwords/
+* [Recover ADSI PWDs](https://www.tarlogic.com/blog/linked-servers-adsi-passwords/)
