@@ -90,5 +90,6 @@
 ## Recommended Content
 * [Recover ADSI PWDs](https://www.tarlogic.com/blog/linked-servers-adsi-passwords/)
 * [MSSQL CLR Proxy](https://github.com/blackarrowsec/mssqlproxy)
+* [MSSQL Link Visualization](https://github.com/etlownoise/xolo)
 * [SQLRecon](https://github.com/skahwah/SQLRecon)
 * [DBATools](https://dbatools.io)
