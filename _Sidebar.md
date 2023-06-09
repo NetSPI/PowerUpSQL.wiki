@@ -89,4 +89,5 @@
 
 ## Recommended Content
 * [Recover ADSI PWDs](https://www.tarlogic.com/blog/linked-servers-adsi-passwords/)
+* [SQLRecon](https://github.com/skahwah/SQLRecon)
 * [DBATools](https://dbatools.io)
