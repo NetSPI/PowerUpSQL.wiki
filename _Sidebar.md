@@ -86,3 +86,6 @@
 * [Evil SQL Client (ESC)](https://github.com/netspi/esc)
 * [SQLC2](https://github.com/NetSPI/SQLC2)
 * [SQL Injection Wiki](https://sqlwiki.netspi.com/)
+
+## Recommended Content
+* [BLOG] https://www.tarlogic.com/blog/linked-servers-adsi-passwords/
