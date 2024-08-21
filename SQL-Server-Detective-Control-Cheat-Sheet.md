@@ -61,10 +61,11 @@ WITH (STATE = ON)
 
 More database-level auditing groups can be found [HERE](https://docs.microsoft.com/en-us/sql/relational-databases/security/auditing/sql-server-audit-action-groups-and-actions?view=sql-server-2017).
 <pre>
--- DATABASE: Audit potentially dangerous procedures
+-- DATABASE: Audit potentially dangerous procedures used for OS command execution
 -- Windows Log: Application
 -- Events: 33205 
-use master
+USE master
+GO
 CREATE DATABASE AUDIT SPECIFICATION [Audit_OSCMDEXEC]
 FOR SERVER AUDIT [TestAudit]
 ADD (EXECUTE ON OBJECT::[dbo].[xp_cmdshell] BY [dbo]),			-- Audit xp_cmdshell execution
@@ -72,6 +73,19 @@ ADD (EXECUTE ON OBJECT::[dbo].[sp_addextendedproc] BY [dbo]),		-- Audit for new 
 ADD (EXECUTE ON OBJECT::[dbo].[sp_execute_external_script] BY [dbo]), 	-- Audit for external scripts like R and Python
 ADD (EXECUTE ON OBJECT::[dbo].[Sp_oacreate] BY [dbo])			-- Audit OLE Automation Procedure execution
 WITH (STATE = ON)
+GO
+
+-- DATABASE: Audit potential credential and proxy account abuse
+-- Windows Log: Application
+-- Events: 33205 
+USE msdb
+GO
+CREATE DATABASE AUDIT SPECIFICATION [ProxyAccountAuditSpec] 
+FOR SERVER AUDIT [TestAudit] 
+ADD (EXECUTE ON OBJECT::[dbo].[sp_add_proxy] BY [dbo]), 
+ADD (EXECUTE ON OBJECT::[dbo].[sp_grant_proxy_to_subsystem] BY [dbo]) 
+WITH (STATE = ON); 
+GO
 </pre>
 
 **View Audit Policies to Verify Configurations**
