@@ -35,6 +35,7 @@
 * [Enumerating Logins and Domain Accounts via SQL Server](https://blog.netspi.com/hacking-sql-server-procedures-part-4-enumerating-domain-accounts/)
 * [Using SQL Server to Attack Forest Trusts](http://www.labofapenetrationtester.com/2017/03/using-sql-server-for-attacking-forest-trust.html)
 * [Exploiting Global Temporary Tables](https://blog.netspi.com/exploiting-sql-server-global-temporary-table-race-conditions)
+* [Hijacking SQL Server Credentials using Agent Jobs for Domain Privilege Escalation](https://www.netspi.com/blog/technical-blog/network-pentesting/hijacking-sql-server-credentials-with-agent-jobs-for-domain-privilege-escalation/)
 
 ## PowerUpSQL Talks
 * 2020 May  [Troopers20 Video](https://www.youtube.com/watch?v=Y0kD-xCZ3aI) 
