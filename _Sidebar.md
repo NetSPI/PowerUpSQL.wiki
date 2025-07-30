@@ -94,3 +94,4 @@
 * [MSSQL Link Visualization](https://github.com/etlownoise/xolo)
 * [SQLRecon](https://github.com/skahwah/SQLRecon)
 * [DBATools](https://dbatools.io)
+* [MSSQLHound](https://github.com/SpecterOps/MSSQLHound)
